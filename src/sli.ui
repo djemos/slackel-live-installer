@@ -1327,7 +1327,7 @@ always following the \"one application per task\ rationale. </property>
     <property name="skip-taskbar-hint">True</property>
     <property name="transient-for">mainwindow</property>
     <property name="program-name">Slackel live Installer</property>
-    <property name="copyright">Copyright © 2014-2025  Dimitris Tzemos</property>
+    <property name="copyright">Copyright © 2014-2026  Dimitris Tzemos</property>
     <property name="license">         GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
 

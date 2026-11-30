@@ -5,7 +5,7 @@ cmake_minimum_required(VERSION 3.5)
 
 set (PROJECT_NAME "sli")
 project (${PROJECT_NAME})
-set (PROJECT_VERSION "1.2.6")
+set (PROJECT_VERSION "1.2.7")
 
 add_subdirectory (po)
 add_subdirectory (src)

@@ -1,46 +1,41 @@
-# SOME DESCRIPTIVE TITLE.
+# Romanian translation for Slackel Live Installer (SLI).
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-# Translators:
-# Dimitris Tzemos <dijemos@gmail.com>, 2015,2017
-# GabiT. <splanckx@gmail.com>, 2015
+#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: slackel-live-installer\n"
+"Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-04-21 20:49+0300\n"
-"PO-Revision-Date: 2025-04-21 20:54+0300\n"
+"PO-Revision-Date: 2026-11-30 17:50+0200\n"
 "Last-Translator: Dimitris Tzemos <dijemos@gmail.com>\n"
-"Language-Team: Romanian (http://www.transifex.com/djemos/slackel-live-"
-"installer/language/ro/)\n"
+"Language-Team: Romanian <ro@li.org>\n"
 "Language: ro\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n==1?0:(((n%100>19)||((n%100==0)&&(n!=0)))?"
-"2:1));\n"
-"X-Generator: Poedit 3.5\n"
 
 #: src/sli.ui:78
 msgid "azerty"
-msgstr ""
+msgstr "azerty"
 
 #: src/sli.ui:81
 msgid "dvorak"
-msgstr ""
+msgstr "dvorak"
 
 #: src/sli.ui:84
 msgid "olpc"
-msgstr ""
+msgstr "olpc"
 
 #: src/sli.ui:87
 msgid "qwerty"
-msgstr ""
+msgstr "qwerty"
 
 #: src/sli.ui:90
 msgid "qwertz"
-msgstr ""
+msgstr "qwertz"
 
 #: src/sli.ui:113
 msgid "btrfs"
@@ -88,15 +83,15 @@ msgstr "_Ajutor"
 
 #: src/sli.ui:252
 msgid "_Slackel Startup Guide"
-msgstr ""
+msgstr "Ghid de pornire _Slackel"
 
 #: src/sli.ui:260
 msgid "S_tartup_Guide"
-msgstr ""
+msgstr "Ghid_de_p_ornire"
 
 #: src/sli.ui:345
 msgid "Partitions"
-msgstr "Partiționare"
+msgstr "Partiții"
 
 #: src/sli.ui:349
 msgid ""
@@ -114,55 +109,55 @@ msgid ""
 msgstr ""
 "Important!\n"
 "\n"
-"Slackel necesită,cel puțin o partiție de swap\n"
-"și o partiție Linux, necesară instalării sistemului de fișiere.\n"
+"Slackel necesită, cel puțin, o partiție swap\n"
+"și o partiție Linux pentru a găzdui arborele principal de directoare.\n"
 "\n"
-"Dacă nu aveți pregătite aceste partiții,\n"
-"apăsați butonul 'Partiționare'\n"
-"pentru a le crea. Aveți grijă, deoarece partiționarea unui disc \n"
-"este o operație delicată ce poate duce la pierderea de date.\n"
-"Sunteți avizați să salvați datele aflate pe disc înainte de a începe "
-"procedura."
+"Dacă nu aveți deja pregătite aceste partiții necesare,\n"
+"trebuie să faceți clic acum pe butonul „Partiții”\n"
+"pentru a le crea. Rețineți că partiționarea unui disc\n"
+"este o operațiune delicată care poate duce la pierderea datelor\n"
+"dacă nu este efectuată cu atenție. Prin urmare, este foarte recomandat\n"
+"să faceți o copie de rezervă a datelor importante înainte de a începe această procedură."
 
 #: src/sli.ui:388
 msgid ""
 "<i>Warning: copy / installation wipes everything on the selected location.</"
 "i>"
 msgstr ""
-"<i>Atenție:copierea fișierelor în / șterge tot ce se află pe această "
-"partiție.</i>"
+"<i>Avertisment: copierea / instalarea șterge totul de pe locația "
+"selectată.</i>"
 
 #: src/sli.ui:413
 msgid "Copy location:"
-msgstr "Locația pentru copiere:"
+msgstr "Locația de copiere:"
 
 #: src/sli.ui:452
 msgid "click here if you want to copy system to usb"
-msgstr "apăsați aici dacă doriți să copiați sistemul pe dispozitiv usb"
+msgstr "faceți clic aici dacă doriți să copiați sistemul pe USB"
 
 #: src/sli.ui:475
 msgid "Copy live system to usb"
-msgstr "Copiere sistem live pe usb"
+msgstr "Copiază sistemul live pe USB"
 
 #: src/sli.ui:501 src/sli.ui:514
 msgid "Choose the filesystem type to format usb."
-msgstr "Alegeți tipul de sistem de fișiere pentru a formata usb."
+msgstr "Alegeți tipul sistemului de fișiere pentru formatarea USB-ului."
 
 #: src/sli.ui:502 src/sli.ui:631
 msgid "Filesystem Type:"
-msgstr "Tipul sistemului de fișiere:"
+msgstr "Tip sistem de fișiere:"
 
 #: src/sli.ui:571
 msgid "Install (e)LiLo"
-msgstr "Instalează (e)Lilo"
+msgstr "Instalează (e)LiLo"
 
 #: src/sli.ui:575
 msgid "check this if you want to install (e)Lilo boot loader"
-msgstr "alegeți dacă doriți să instalați încărcătorul de sistem (e)Lilo"
+msgstr "bifați aici dacă doriți să instalați încărcătorul de pornire (e)Lilo"
 
 #: src/sli.ui:589 src/sli.ui:622
 msgid "choose the Linux partition to hold the main directory tree."
-msgstr "alegeți partiția Linux pe care va fi instalat sistemul."
+msgstr "alegeți partiția Linux care va găzdui arborele principal de directoare."
 
 #: src/sli.ui:605
 msgid "Install Grub"
@@ -170,15 +165,15 @@ msgstr "Instalează Grub"
 
 #: src/sli.ui:609
 msgid "check this if you want to install Grub boot loader"
-msgstr "alegeți dacă vreți să instalați Grub"
+msgstr "bifați aici dacă doriți să instalați încărcătorul de pornire Grub"
 
 #: src/sli.ui:623
 msgid "Install location:"
-msgstr "Locația instalării:"
+msgstr "Locația de instalare:"
 
 #: src/sli.ui:630 src/sli.ui:642
 msgid "Choose the filesystem type to format partition(s)."
-msgstr "Alegeți tipul sistemului de fișiere pentru formatarea partițiilor."
+msgstr "Alegeți tipul sistemului de fișiere pentru formatarea partiției (partițiilor)."
 
 #: src/sli.ui:663 src/sli.ui:676
 msgid ""
@@ -186,58 +181,62 @@ msgid ""
 "here.\n"
 "Otherwise leave it empty."
 msgstr ""
-"Dacă doriți să instalați partiția /home pe alt disc,alegeți aici.\n"
-"Altfel,nu modificați."
+"Dacă doriți să utilizați o partiție home pe un alt disc, alegeți una de "
+"aici.\n"
+"Altfel, lăsați câmpul gol."
 
 #: src/sli.ui:665
 msgid "Home location:"
-msgstr "Locația partiției home:"
+msgstr "Locația Home:"
 
 #: src/sli.ui:695
 msgid "Format Ηome"
-msgstr "Formatare Home"
+msgstr "Formatează Home"
 
 #: src/sli.ui:699
 msgid "check this if you want to format /home partition"
-msgstr "alegeți aici dacă doriți formatarea partiției /home"
+msgstr "bifați aici dacă doriți să formatați partiția /home"
 
 #: src/sli.ui:720
 msgid ""
 "click here if you want to install system to internal or external ssd disk or "
 "a USB stick "
-msgstr "apăsați aici pentru a instala sistemul pe disc"
+msgstr ""
+"faceți clic aici dacă doriți să instalați sistemul pe un disc SSD intern "
+"sau extern ori pe un stick USB "
 
 #: src/sli.ui:742
 msgid "Install live system"
-msgstr "Instalare sistem live"
+msgstr "Instalează sistemul live"
 
 #: src/sli.ui:806
 msgid "Actions needed before proceeding with system installation.\n"
-msgstr "Acțiuni necesare înaintea trecerii la instalarea sistemului\n"
+msgstr ""
+"Acțiuni necesare înainte de a continua instalarea sistemului.\n"
 
 #: src/sli.ui:832
 msgid "System clock"
-msgstr ""
+msgstr "Ceasul sistemului"
 
 #: src/sli.ui:836
 msgid "Please set the time, date and time zone:"
-msgstr ""
+msgstr "Vă rugăm să setați ora, data și fusul orar:"
 
 #: src/sli.ui:895 src/sli.ui:3002
 msgid "Language"
-msgstr ""
+msgstr "Limbă"
 
 #: src/sli.ui:899
 msgid "Select a default system locale."
-msgstr ""
+msgstr "Selectați o configurație regională (locale) implicită a sistemului."
 
 #: src/sli.ui:923
 msgid "keyboard"
-msgstr ""
+msgstr "tastatură"
 
 #: src/sli.ui:927
 msgid "Select your preferred keyboard type."
-msgstr ""
+msgstr "Selectați tipul de tastatură preferat."
 
 #: src/sli.ui:963
 msgid ""
@@ -245,28 +244,29 @@ msgid ""
 "your\n"
 "login name."
 msgstr ""
-"Setați parola root,definiți numele de logare,alegeți o parolă\n"
-"pentru numele de logare."
-
+"Setați parola root, definiți numele de autentificare și alegeți o parolă "
+"asociată\n"
+"numelui dumneavoastră de autentificare."
 #: src/sli.ui:997
 msgid "root password"
-msgstr "parolă root"
+msgstr "parola root"
 
 #: src/sli.ui:1004
 msgid "user name"
-msgstr "nume user"
+msgstr "nume utilizator"
 
 #: src/sli.ui:1015
 msgid "user password"
-msgstr "parolă user"
+msgstr "parolă utilizator"
 
 #: src/sli.ui:1026
 msgid ""
 "Here you must define your login name which should only include\n"
 "alphanumerical characters with no space or upper case letters."
 msgstr ""
-"Aici trebuie să definiți numele de logare care trebuie să includă\n"
-"caractere alfanumerice,fără spații sau litere mari. "
+"Aici trebuie să definiți numele de autentificare, care trebuie să includă "
+"doar\n"
+"caractere alfanumerice, fără spații sau majuscule."
 
 #: src/sli.ui:1043
 msgid ""
@@ -275,10 +275,11 @@ msgid ""
 "of upper and lower case letters, numbers, and even symbols\n"
 "(such as the @, !, and &)"
 msgstr ""
-"Alegeți o parolă sau frază pentru \n"
-"numele de logare.Parola sau fraza trebuie să conțină\n"
-"un amestec de litere mici,mari,numere și eventual simboluri\n"
-"(cum ar fi @,! și &)"
+"Alegeți o parolă sau o frază de acces asociată\n"
+"numelui dumneavoastră de autentificare. Parola sau fraza de acces trebuie să "
+"includă o combinație\n"
+"de litere mari și mici, cifre și chiar simboluri\n"
+"(cum ar fi @, ! și &)"
 
 #: src/sli.ui:1063
 msgid ""
@@ -288,27 +289,27 @@ msgid ""
 "passphrase should include a mix of upper and lower case\n"
 "letters, numbers, and even symbols (such as the @, !, and &)"
 msgstr ""
-"În sistemele Linux,contul de superuser sau root,este un cont special\n"
-"folosit la administrarea sistemului.Aici trebuie\n"
-"setată parola sau fraza pentru acesta.De reținut,această parolă\n"
-"sau frază trebuie să conțină un amestec de litere mici și mari,\n"
-"cifre și simboluri(cum ar fi @,! și &)."
+"Pe sistemele Linux, superutilizatorul, sau root, este un cont de utilizator\n"
+"special folosit pentru administrarea sistemului. Aici trebuie să setați\n"
+"parola sau fraza de acces a acestuia. Rețineți, această parolă sau\n"
+"frază de acces trebuie să includă o combinație de litere mari și mici,\n"
+"cifre și chiar simboluri (cum ar fi @, ! și &)"
 
 #: src/sli.ui:1082
 msgid ""
 "Here you must retype the superuser (root) password as a\n"
 "confirmation of your choice."
 msgstr ""
-"Reintroduceți parola root\n"
-"pentru confirmare."
+"Aici trebuie să reintroduceți parola superutilizatorului (root) pentru\n"
+"confirmarea alegerii dumneavoastră."
 
 #: src/sli.ui:1098
 msgid ""
 "Here you must retype your password as\n"
 "a confirmation of your choice."
 msgstr ""
-"Aici trebuie să reintroduceți parola\n"
-"pentru a confirma alegerea."
+"Aici trebuie să reintroduceți parola pentru\n"
+"confirmarea alegerii dumneavoastră."
 
 #: src/sli.ui:1114 src/sli.ui:1130
 msgid "visible"
@@ -319,16 +320,16 @@ msgid ""
 "Check this box if you want to be able to see the password\n"
 "you are typing."
 msgstr ""
-"Apăsați acest buton dacă doriți să vedeți parola\n"
-"introdusă."
+"Bifați această casetă dacă doriți să vedeți parola\n"
+"pe care o tastați."
 
 #: src/sli.ui:1172
 msgid "Choose installation mode"
-msgstr "Alegeți tipul instalării"
+msgstr "Alegeți modul de instalare"
 
 #: src/sli.ui:1197
 msgid "core installation"
-msgstr "instalare minimală"
+msgstr "instalare minimală (core)"
 
 #: src/sli.ui:1201
 msgid ""
@@ -339,16 +340,17 @@ msgid ""
 "installation for any specific purpose, such as a web server.\n"
 "file server etc. "
 msgstr ""
-"Instalare minimală:\n"
-"Include doar pachetele necesare pentru a porni \n"
-"sistemul.Mediul grafic nu este inclus.Acesta este ideal\n"
-"pentru userii experimentați și pentru cei ce doresc să\n"
-"customizeze instalarea din motive specifice,cum ar fi server\n"
-"de web sau fișiere,etc."
+"Instalare minimală (Core):\n"
+"Sunt incluse doar elementele strict esențiale pentru pornirea unui sistem în "
+"modul consolă.\n"
+"Nu este furnizat un mediu grafic. Aceasta este ideală\n"
+"dacă sunteți un utilizator experimentat și doriți să vă personalizați\n"
+"instalarea pentru un scop specific, cum ar fi un server web,\n"
+"server de fișiere etc. "
 
 #: src/sli.ui:1219
 msgid "basic installation"
-msgstr "instalare de bază"
+msgstr "instalare de bază (basic)"
 
 #: src/sli.ui:1223
 msgid ""
@@ -359,16 +361,16 @@ msgid ""
 "would like to install a lightweight system and add their own\n"
 "choice of applications."
 msgstr ""
-"Instalare de bază:\n"
-"Se instalează desktop-ul de bază ce include unele extra-aplicații cum ar "
-"fi \n"
-"un browser de web și managerul de pachete gslapt.Este ideal pentru \n"
-"userii avansați care doresc un sistem cu mai puține aplicații\n"
-"și un consum redus de resurse."
+"Instalare de bază (Basic):\n"
+"Instalează doar un mediu desktop de bază, cu foarte puține\n"
+"aplicații suplimentare, cum ar fi un browser web și\n"
+"managerul de pachete gslapt. Ideală pentru utilizatorii avansați care\n"
+"doresc să instaleze un sistem ușor și să își adauge propria\n"
+"selecție de aplicații."
 
 #: src/sli.ui:1241
 msgid "full installation"
-msgstr "instalare completă"
+msgstr "instalare completă (full)"
 
 #: src/sli.ui:1245
 msgid ""
@@ -378,9 +380,11 @@ msgid ""
 "and a complete selection of matching applications,\n"
 "always following the \\\"one application per task\\ rationale. "
 msgstr ""
-"Instalare completă:\n"
-"Cuprinde tot ce este inclus în imaginea iso.Toate aplicațiile\n"
-"care vin cu desktop-ul respectiv sunt incluse."
+"Instalare completă (Full):\n"
+"Se instalează tot ceea ce este inclus în imaginea ISO. Aceasta include \n"
+"un mediu desktop complet\n"
+"și o selecție completă de aplicații potrivite,\n"
+"urmând întotdeauna principiul \\\"o aplicație pentru fiecare sarcină\\\". "
 
 #: src/sli.ui:1321
 msgid "About"
@@ -388,39 +392,39 @@ msgstr "Despre"
 
 #: src/sli.ui:2008
 msgid "translator-credits"
-msgstr ""
+msgstr "translator-credits"
 
 #: src/sli.ui:2034
 msgid "Date and time settings"
-msgstr ""
+msgstr "Setări dată și oră"
 
 #: src/sli.ui:2103
 msgid "Keep clock synchronized with internet servers"
-msgstr ""
+msgstr "Menține ceasul sincronizat cu serverele de internet"
 
 #: src/sli.ui:2129
 msgid "Synchronize now"
-msgstr ""
+msgstr "Sincronizează acum"
 
 #: src/sli.ui:2157
 msgid "Time Zone:"
-msgstr ""
+msgstr "Fus orar:"
 
 #: src/sli.ui:2190
 msgid "Select time zone..."
-msgstr ""
+msgstr "Selectați fusul orar..."
 
 #: src/sli.ui:2212
 msgid "Hardware clock is set to Coordinated Universal Time (UTC)"
-msgstr ""
+msgstr "Ceasul hardware este setat la Timpul Universal Coordonat (UTC)"
 
 #: src/sli.ui:2340
 msgid "Time:"
-msgstr ""
+msgstr "Oră:"
 
 #: src/sli.ui:2351
 msgid "Date:"
-msgstr ""
+msgstr "Dată:"
 
 #: src/sli.ui:2385
 msgid ""
@@ -428,16 +432,16 @@ msgid ""
 "boot. \n"
 "Choose (e)Lilo instead. Please verify and correct."
 msgstr ""
-"Nu puteți instala boot-loader-ul Grub pe o partiție formatată cu "
-"xfs.Sistemul nu va porni.Puteți încerca (e)Lilo.Vă rugăm verificați și "
-"corectați. "
+"Nu se poate instala încărcătorul de pornire Grub pe un sistem de fișiere "
+"xfs. Sistemul nu va porni. \n"
+"Alegeți (e)Lilo în schimb. Vă rugăm să verificați și să corectați."
 
 #: src/sli.ui:2427
 msgid ""
 "Cannot install both (e)Lilo and Grub boot loaders. Please verify and correct."
 msgstr ""
-"Nu puteți instala (e)Lilo și Grub în același timp.Vă rugăm verificați și "
-"corectați."
+"Nu se pot instala simultan ambele încărcătoare de pornire ((e)Lilo și Grub). "
+"Vă rugăm să verificați și să corectați."
 
 #: src/sli.ui:2464 src/sli.ui:2512
 msgid "sli"
@@ -445,22 +449,23 @@ msgstr "sli"
 
 #: src/sli.ui:2474
 msgid "Error encountered."
-msgstr "Eroare întâmpinată."
+msgstr "A apărut o eroare."
 
 #: src/sli.ui:2521
 msgid "Installation completed."
-msgstr "Instalare terminată."
+msgstr "Instalare finalizată."
 
 #: src/sli.ui:2566
 msgid "Your two root password entries do not match. Please verify and correct."
 msgstr ""
-"Cele două parole introduse pentru root nu se potrivesc.Vă rugăm verificați "
-"și corectați. "
+"Cele două parole root introduse nu se potrivesc. Vă rugăm să verificați și "
+"să corectați."
 
 #: src/sli.ui:2610
 msgid "Your two user password entries do not match. Please verify and correct."
 msgstr ""
-"Cele două parole introduse nu se potrivesc.Vă rugăm verificați și corectați. "
+"Cele două parole de utilizator introduse nu se potrivesc. Vă rugăm să "
+"verificați și să corectați."
 
 #: src/sli.ui:2654
 msgid ""
@@ -470,59 +475,59 @@ msgid ""
 "\n"
 "Please verify and correct.\n"
 msgstr ""
-"căsuțele pentru parola root,numele userului și parola userului\n"
+"Câmpurile pentru parola root, numele de utilizator și parola de utilizator \n"
 "nu pot fi goale.\n"
-"parolele pentru root și user trebuie să aibă cel puțin 5 caractere \n"
+"Parola root și parola de utilizator trebuie să aibă cel puțin 5 caractere.\n"
 "\n"
-"Vă rugăm verificați și corectați. \n"
+"Vă rugăm să verificați și să corectați.\n"
 
 #: src/sli.ui:2696
 msgid "Keyboard settings"
-msgstr ""
+msgstr "Setări tastatură"
 
 #: src/sli.ui:2775
 msgid "Please select your preferred keyboard type and map."
-msgstr ""
+msgstr "Vă rugăm să selectați tipul și aranjamentul de tastatură preferate."
 
 #: src/sli.ui:2813
 msgid "keyboard type"
-msgstr ""
+msgstr "tip tastatură"
 
 #: src/sli.ui:2849
 msgid "keyboard map"
-msgstr ""
+msgstr "aranjament tastatură"
 
 #: src/sli.ui:2885
 msgid "System language"
-msgstr ""
+msgstr "Limba sistemului"
 
 #: src/sli.ui:2965
 msgid "Please select a default system locale."
-msgstr ""
+msgstr "Vă rugăm să selectați o configurație regională (locale) implicită a sistemului."
 
 #: src/sli.ui:3014
 msgid "Locale"
-msgstr ""
+msgstr "Configurație regională (Locale)"
 
 #: src/sli.ui:3042
 msgid "Select time zone"
-msgstr ""
+msgstr "Selectați fusul orar"
 
 #: src/sli.ui:3108
 msgid "Please select your time zone:"
-msgstr ""
+msgstr "Vă rugăm să selectați fusul dumneavoastră orar:"
 
 #: src/sli.ui:3147
 msgid "General area"
-msgstr ""
+msgstr "Zonă generală"
 
 #: src/sli.ui:3183
 msgid "Location"
-msgstr ""
+msgstr "Locație"
 
 #: src/sli.ui:3223
 msgid "Error: system is not live."
-msgstr "Eroare: sistemul nu funcționează."
+msgstr "Eroare: sistemul nu este în modul live."
 
 #: src/sli.desktop.in.h:1 src/sli-kde.desktop.in.h:1
 msgid "Slackel-Live Installation"

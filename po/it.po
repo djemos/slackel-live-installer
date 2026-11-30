@@ -1,0 +1,530 @@
+# Italian translation for Slackel Live Installer (SLI).
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-04-21 20:49+0300\n"
+"PO-Revision-Date: 2026-11-30 17:52+0200\n"
+"Last-Translator: Dimitris Tzemos <dijemos@gmail.com>\n"
+"Language-Team: Italian <it@li.org>\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/sli.ui:78
+msgid "azerty"
+msgstr "azerty"
+
+#: src/sli.ui:81
+msgid "dvorak"
+msgstr "dvorak"
+
+#: src/sli.ui:84
+msgid "olpc"
+msgstr "olpc"
+
+#: src/sli.ui:87
+msgid "qwerty"
+msgstr "qwerty"
+
+#: src/sli.ui:90
+msgid "qwertz"
+msgstr "qwertz"
+
+#: src/sli.ui:113
+msgid "btrfs"
+msgstr "btrfs"
+
+#: src/sli.ui:116
+msgid "ext2"
+msgstr "ext2"
+
+#: src/sli.ui:119 src/sli.ui:145
+msgid "ext3"
+msgstr "ext3"
+
+#: src/sli.ui:122
+msgid "ext4"
+msgstr "ext4"
+
+#: src/sli.ui:125
+msgid "jfs"
+msgstr "jfs"
+
+#: src/sli.ui:128
+msgid "reiserfs"
+msgstr "reiserfs"
+
+#: src/sli.ui:131
+msgid "xfs"
+msgstr "xfs"
+
+#: src/sli.ui:142
+msgid "vfat"
+msgstr "vfat"
+
+#: src/sli.ui:177
+msgid "Slackel Installation"
+msgstr "Installazione di Slackel"
+
+#: src/sli.ui:198
+msgid "_File"
+msgstr "_File"
+
+#: src/sli.ui:228
+msgid "_Help"
+msgstr "_Aiuto"
+
+#: src/sli.ui:252
+msgid "_Slackel Startup Guide"
+msgstr "Guida introduttiva di _Slackel"
+
+#: src/sli.ui:260
+msgid "S_tartup_Guide"
+msgstr "Guida_i_ntroduttiva"
+
+#: src/sli.ui:345
+msgid "Partitions"
+msgstr "Partizioni"
+
+#: src/sli.ui:349
+msgid ""
+"Important!\n"
+"\n"
+"Slackel needs, at the very minimum, one swap partition\n"
+"and one Linux partition to hold its main directory tree.\n"
+"\n"
+"If you do not already have these needed partitions ready, \n"
+"you should now click on the button 'Partitions'\n"
+"in order to create them. Be aware that partitioning a disk\n"
+"drive is a delicate operation which could lead to data loss\n"
+"if not performed cautiously. It is therefore highly advisable\n"
+"to backup important data before starting this procedure."
+msgstr ""
+"Importante!\n"
+"\n"
+"Slackel richiede, come minimo indispensabile, una partizione di swap\n"
+"e una partizione Linux per contenere l'albero delle directory principali.\n"
+"\n"
+"Se non disponi già di queste partizioni necessarie,\n"
+"fai clic ora sul pulsante «Partizioni»\n"
+"per crearle. Tieni presente che il partizionamento di un disco\n"
+"è un'operazione delicata che può comportare la perdita di dati\n"
+"se non eseguita con cautela. Si consiglia pertanto vivamente\n"
+"di effettuare un backup dei dati importanti prima di avviare questa procedura."
+
+#: src/sli.ui:388
+msgid ""
+"<i>Warning: copy / installation wipes everything on the selected location.</"
+"i>"
+msgstr ""
+"<i>Avvertenza: la copia / installazione cancella tutti i dati nella posizione "
+"selezionata.</i>"
+
+#: src/sli.ui:413
+msgid "Copy location:"
+msgstr "Posizione di copia:"
+
+#: src/sli.ui:452
+msgid "click here if you want to copy system to usb"
+msgstr "fai clic qui se desideri copiare il sistema su USB"
+
+#: src/sli.ui:475
+msgid "Copy live system to usb"
+msgstr "Copia il sistema live su USB"
+
+#: src/sli.ui:501 src/sli.ui:514
+msgid "Choose the filesystem type to format usb."
+msgstr "Scegli il tipo di file system per formattare l'unità USB."
+
+#: src/sli.ui:502 src/sli.ui:631
+msgid "Filesystem Type:"
+msgstr "Tipo di file system:"
+
+#: src/sli.ui:571
+msgid "Install (e)LiLo"
+msgstr "Installa (e)LiLo"
+
+#: src/sli.ui:575
+msgid "check this if you want to install (e)Lilo boot loader"
+msgstr "seleziona questa casella per installare il boot loader (e)Lilo"
+
+#: src/sli.ui:589 src/sli.ui:622
+msgid "choose the Linux partition to hold the main directory tree."
+msgstr "scegli la partizione Linux che conterrà l'albero delle directory principali."
+
+#: src/sli.ui:605
+msgid "Install Grub"
+msgstr "Installa Grub"
+
+#: src/sli.ui:609
+msgid "check this if you want to install Grub boot loader"
+msgstr "seleziona questa casella per installare il boot loader Grub"
+
+#: src/sli.ui:623
+msgid "Install location:"
+msgstr "Posizione di installazione:"
+
+#: src/sli.ui:630 src/sli.ui:642
+msgid "Choose the filesystem type to format partition(s)."
+msgstr "Scegli il tipo di file system per formattare le partizioni."
+
+#: src/sli.ui:663 src/sli.ui:676
+msgid ""
+"If you want to use a home partition to another disk then choose one from "
+"here.\n"
+"Otherwise leave it empty."
+msgstr ""
+"Se desideri utilizzare una partizione home su un altro disco, scegline una da "
+"qui.\n"
+"Altrimenti lascia vuoto questo campo."
+
+#: src/sli.ui:665
+msgid "Home location:"
+msgstr "Posizione Home:"
+
+#: src/sli.ui:695
+msgid "Format Ηome"
+msgstr "Formatta Home"
+
+#: src/sli.ui:699
+msgid "check this if you want to format /home partition"
+msgstr "seleziona questa casella per formattare la partizione /home"
+
+#: src/sli.ui:720
+msgid ""
+"click here if you want to install system to internal or external ssd disk or "
+"a USB stick "
+msgstr ""
+"fai clic qui se desideri installare il sistema su un disco SSD interno o "
+"esterno oppure su una chiavetta USB "
+
+#: src/sli.ui:742
+msgid "Install live system"
+msgstr "Installa il sistema live"
+
+#: src/sli.ui:806
+msgid "Actions needed before proceeding with system installation.\n"
+msgstr ""
+"Azioni necessarie prima di procedere con l'installazione del sistema.\n"
+
+#: src/sli.ui:832
+msgid "System clock"
+msgstr "Orologio di sistema"
+
+#: src/sli.ui:836
+msgid "Please set the time, date and time zone:"
+msgstr "Imposta l'ora, la data e il fuso orario:"
+
+#: src/sli.ui:895 src/sli.ui:3002
+msgid "Language"
+msgstr "Lingua"
+
+#: src/sli.ui:899
+msgid "Select a default system locale."
+msgstr "Seleziona una localizzazione (locale) predefinita di sistema."
+
+#: src/sli.ui:923
+msgid "keyboard"
+msgstr "tastiera"
+
+#: src/sli.ui:927
+msgid "Select your preferred keyboard type."
+msgstr "Seleziona il tipo di tastiera preferito."
+
+#: src/sli.ui:963
+msgid ""
+"Set root password, define login name, choose a password to be coupled with "
+"your\n"
+"login name."
+msgstr ""
+"Imposta la password di root, definisci il nome utente e scegli una password da "
+"abbinare al tuo\n"
+"nome utente."
+#: src/sli.ui:997
+msgid "root password"
+msgstr "password di root"
+
+#: src/sli.ui:1004
+msgid "user name"
+msgstr "nome utente"
+
+#: src/sli.ui:1015
+msgid "user password"
+msgstr "password utente"
+
+#: src/sli.ui:1026
+msgid ""
+"Here you must define your login name which should only include\n"
+"alphanumerical characters with no space or upper case letters."
+msgstr ""
+"Qui devi definire il tuo nome di accesso, che deve includere solo\n"
+"caratteri alfanumerici, senza spazi né lettere maiuscole."
+
+#: src/sli.ui:1043
+msgid ""
+"Choose a password or passphrase to be coupled with your\n"
+"login name. Your password or passprase should include a mix\n"
+"of upper and lower case letters, numbers, and even symbols\n"
+"(such as the @, !, and &)"
+msgstr ""
+"Scegli una password o una passphrase da associare al tuo\n"
+"nome utente. La password o passphrase dovrebbe includere una combinazione\n"
+"di lettere maiuscole e minuscole, numeri e anche simboli\n"
+"(come @, ! e &)"
+
+#: src/sli.ui:1063
+msgid ""
+"On Linux systems, the superuser, or root, is a special user\n"
+"account used for system administration. Here you must set\n"
+"its password or passphrase. Remember, this password or\n"
+"passphrase should include a mix of upper and lower case\n"
+"letters, numbers, and even symbols (such as the @, !, and &)"
+msgstr ""
+"Sui sistemi Linux, il superutente, o root, è un account utente\n"
+"speciale utilizzato per l'amministrazione del sistema. Qui devi impostare\n"
+"la sua password o passphrase. Ricorda che questa password o\n"
+"passphrase dovrebbe includere una combinazione di lettere maiuscole e minuscole,\n"
+"numeri e anche simboli (come @, ! e &)"
+
+#: src/sli.ui:1082
+msgid ""
+"Here you must retype the superuser (root) password as a\n"
+"confirmation of your choice."
+msgstr ""
+"Digita nuovamente qui la password del superutente (root) per\n"
+"confermare la tua scelta."
+
+#: src/sli.ui:1098
+msgid ""
+"Here you must retype your password as\n"
+"a confirmation of your choice."
+msgstr ""
+"Digita nuovamente qui la tua password per\n"
+"confermare la tua scelta."
+
+#: src/sli.ui:1114 src/sli.ui:1130
+msgid "visible"
+msgstr "visibile"
+
+#: src/sli.ui:1118 src/sli.ui:1134
+msgid ""
+"Check this box if you want to be able to see the password\n"
+"you are typing."
+msgstr ""
+"Seleziona questa casella se desideri visualizzare la password\n"
+"che stai digitando."
+
+#: src/sli.ui:1172
+msgid "Choose installation mode"
+msgstr "Scegli la modalità di installazione"
+
+#: src/sli.ui:1197
+msgid "core installation"
+msgstr "installazione minimale (core)"
+
+#: src/sli.ui:1201
+msgid ""
+"Core installation:\n"
+"Only the minimum essentials for a console system to start are\n"
+"included. A graphical environment is not provided. This is ideal\n"
+"if you are an experienced user and want to customize your\n"
+"installation for any specific purpose, such as a web server.\n"
+"file server etc. "
+msgstr ""
+"Installazione minimale (Core):\n"
+"Sono inclusi solo gli elementi minimi essenziali per l'avvio di un sistema "
+"in modalità console.\n"
+"Non viene fornito un ambiente grafico. È l'ideale\n"
+"se sei un utente esperto e desideri personalizzare la tua\n"
+"installazione per scopi specifici, come un server web,\n"
+"file server ecc. "
+
+#: src/sli.ui:1219
+msgid "basic installation"
+msgstr "installazione di base (basic)"
+
+#: src/sli.ui:1223
+msgid ""
+"Basic installation:\n"
+"This installs only a basic desktop environment, with very few\n"
+"extra applications installed on top, such as a web browser and\n"
+"the gslapt package manager. Ideal for advanced users that\n"
+"would like to install a lightweight system and add their own\n"
+"choice of applications."
+msgstr ""
+"Installazione di base (Basic):\n"
+"Installa solo un ambiente desktop essenziale, con pochissime\n"
+"applicazioni aggiuntive, come un browser web e\n"
+"il gestore di pacchetti gslapt. Ideale per utenti avanzati che\n"
+"desiderano installare un sistema leggero e aggiungere la propria\n"
+"selezione di applicazioni."
+
+#: src/sli.ui:1241
+msgid "full installation"
+msgstr "installazione completa (full)"
+
+#: src/sli.ui:1245
+msgid ""
+"Full installation:\n"
+"Everything that is included in the iso is installed. That includes \n"
+"a complete desktop environment\n"
+"and a complete selection of matching applications,\n"
+"always following the \\\"one application per task\\ rationale. "
+msgstr ""
+"Installazione completa (Full):\n"
+"Viene installato tutto ciò che è incluso nell'immagine ISO. Ciò comprende \n"
+"un ambiente desktop completo\n"
+"e una selezione completa di applicazioni adeguate,\n"
+"seguendo sempre il principio \\\"un'applicazione per ogni attività\\\". "
+
+#: src/sli.ui:1321
+msgid "About"
+msgstr "Informazioni"
+
+#: src/sli.ui:2008
+msgid "translator-credits"
+msgstr "translator-credits"
+
+#: src/sli.ui:2034
+msgid "Date and time settings"
+msgstr "Impostazioni di data e ora"
+
+#: src/sli.ui:2103
+msgid "Keep clock synchronized with internet servers"
+msgstr "Mantieni l'orologio sincronizzato con i server Internet"
+
+#: src/sli.ui:2129
+msgid "Synchronize now"
+msgstr "Sincronizza ora"
+
+#: src/sli.ui:2157
+msgid "Time Zone:"
+msgstr "Fuso orario:"
+
+#: src/sli.ui:2190
+msgid "Select time zone..."
+msgstr "Seleziona fuso orario..."
+
+#: src/sli.ui:2212
+msgid "Hardware clock is set to Coordinated Universal Time (UTC)"
+msgstr "L'orologio hardware è impostato sul Tempo Universale Coordinato (UTC)"
+
+#: src/sli.ui:2340
+msgid "Time:"
+msgstr "Ora:"
+
+#: src/sli.ui:2351
+msgid "Date:"
+msgstr "Data:"
+
+#: src/sli.ui:2385
+msgid ""
+"Cannot install Grub boot loader on an xfs filesystem. System will not "
+"boot. \n"
+"Choose (e)Lilo instead. Please verify and correct."
+msgstr ""
+"Impossibile installare il boot loader Grub su un file system xfs. Il "
+"sistema non si avvierà. \n"
+"Scegli invece (e)Lilo. Verifica e correggi."
+
+#: src/sli.ui:2427
+msgid ""
+"Cannot install both (e)Lilo and Grub boot loaders. Please verify and correct."
+msgstr ""
+"Impossibile installare contemporaneamente entrambi i boot loader ((e)Lilo e "
+"Grub). Verifica e correggi."
+
+#: src/sli.ui:2464 src/sli.ui:2512
+msgid "sli"
+msgstr "sli"
+
+#: src/sli.ui:2474
+msgid "Error encountered."
+msgstr "Si è verificato un errore."
+
+#: src/sli.ui:2521
+msgid "Installation completed."
+msgstr "Installazione completata."
+
+#: src/sli.ui:2566
+msgid "Your two root password entries do not match. Please verify and correct."
+msgstr ""
+"Le due password di root inserite non corrispondono. Verifica e correggi."
+
+#: src/sli.ui:2610
+msgid "Your two user password entries do not match. Please verify and correct."
+msgstr ""
+"Le due password utente inserite non corrispondono. Verifica e correggi."
+
+#: src/sli.ui:2654
+msgid ""
+"root password, user name and user password entries \n"
+"cannot be emtpy.\n"
+"root password and user password should have at least 5 characters\n"
+"\n"
+"Please verify and correct.\n"
+msgstr ""
+"I campi password di root, nome utente e password utente \n"
+"non possono essere vuoti.\n"
+"La password di root e la password utente devono contenere almeno 5 caratteri.\n"
+"\n"
+"Verifica e correggi.\n"
+
+#: src/sli.ui:2696
+msgid "Keyboard settings"
+msgstr "Impostazioni della tastiera"
+
+#: src/sli.ui:2775
+msgid "Please select your preferred keyboard type and map."
+msgstr "Seleziona il tipo e la mappatura della tastiera preferiti."
+
+#: src/sli.ui:2813
+msgid "keyboard type"
+msgstr "tipo di tastiera"
+
+#: src/sli.ui:2849
+msgid "keyboard map"
+msgstr "mappatura tastiera"
+
+#: src/sli.ui:2885
+msgid "System language"
+msgstr "Lingua di sistema"
+
+#: src/sli.ui:2965
+msgid "Please select a default system locale."
+msgstr "Seleziona una localizzazione (locale) predefinita di sistema."
+
+#: src/sli.ui:3014
+msgid "Locale"
+msgstr "Localizzazione (Locale)"
+
+#: src/sli.ui:3042
+msgid "Select time zone"
+msgstr "Seleziona fuso orario"
+
+#: src/sli.ui:3108
+msgid "Please select your time zone:"
+msgstr "Seleziona il tuo fuso orario:"
+
+#: src/sli.ui:3147
+msgid "General area"
+msgstr "Area generale"
+
+#: src/sli.ui:3183
+msgid "Location"
+msgstr "Località"
+
+#: src/sli.ui:3223
+msgid "Error: system is not live."
+msgstr "Errore: il sistema non è in modalità live."
+
+#: src/sli.desktop.in.h:1 src/sli-kde.desktop.in.h:1
+msgid "Slackel-Live Installation"
+msgstr "Installazione di Slackel-Live"

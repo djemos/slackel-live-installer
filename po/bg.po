@@ -1,0 +1,529 @@
+# Bulgarian translation for Slackel Live Installer (SLI).
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-04-21 20:49+0300\n"
+"PO-Revision-Date: 2026-11-30 17:57+0200\n"
+"Last-Translator: Dimitris Tzemos <dijemos@gmail.com>\n"
+"Language-Team: Bulgarian <dict@ludost.net>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/sli.ui:78
+msgid "azerty"
+msgstr "azerty"
+
+#: src/sli.ui:81
+msgid "dvorak"
+msgstr "dvorak"
+
+#: src/sli.ui:84
+msgid "olpc"
+msgstr "olpc"
+
+#: src/sli.ui:87
+msgid "qwerty"
+msgstr "qwerty"
+
+#: src/sli.ui:90
+msgid "qwertz"
+msgstr "qwertz"
+
+#: src/sli.ui:113
+msgid "btrfs"
+msgstr "btrfs"
+
+#: src/sli.ui:116
+msgid "ext2"
+msgstr "ext2"
+
+#: src/sli.ui:119 src/sli.ui:145
+msgid "ext3"
+msgstr "ext3"
+
+#: src/sli.ui:122
+msgid "ext4"
+msgstr "ext4"
+
+#: src/sli.ui:125
+msgid "jfs"
+msgstr "jfs"
+
+#: src/sli.ui:128
+msgid "reiserfs"
+msgstr "reiserfs"
+
+#: src/sli.ui:131
+msgid "xfs"
+msgstr "xfs"
+
+#: src/sli.ui:142
+msgid "vfat"
+msgstr "vfat"
+
+#: src/sli.ui:177
+msgid "Slackel Installation"
+msgstr "Инсталиране на Slackel"
+
+#: src/sli.ui:198
+msgid "_File"
+msgstr "_Файл"
+
+#: src/sli.ui:228
+msgid "_Help"
+msgstr "_Помощ"
+
+#: src/sli.ui:252
+msgid "_Slackel Startup Guide"
+msgstr "_Ръководство за стартиране на Slackel"
+
+#: src/sli.ui:260
+msgid "S_tartup_Guide"
+msgstr "Р_ъководство_за_стартиране"
+
+#: src/sli.ui:345
+msgid "Partitions"
+msgstr "Дялове"
+
+#: src/sli.ui:349
+msgid ""
+"Important!\n"
+"\n"
+"Slackel needs, at the very minimum, one swap partition\n"
+"and one Linux partition to hold its main directory tree.\n"
+"\n"
+"If you do not already have these needed partitions ready, \n"
+"you should now click on the button 'Partitions'\n"
+"in order to create them. Be aware that partitioning a disk\n"
+"drive is a delicate operation which could lead to data loss\n"
+"if not performed cautiously. It is therefore highly advisable\n"
+"to backup important data before starting this procedure."
+msgstr ""
+"Важно!\n"
+"\n"
+"Slackel изисква като минимум един дял за виртуална памет (swap)\n"
+"и един Linux дял за основното дърво с директории.\n"
+"\n"
+"Ако все още нямате готови тези необходими дялове,\n"
+"сега трябва да щракнете върху бутона „Дялове“,\n"
+"за да ги създадете. Имайте предвид, че разделянето на твърдия диск\n"
+"е деликатна операция, която може да доведе до загуба на данни,\n"
+"ако не се извърши внимателно. Поради това е силно препоръчително\n"
+"да направите резервно копие на важните данни, преди да започнете тази процедура."
+
+#: src/sli.ui:388
+msgid ""
+"<i>Warning: copy / installation wipes everything on the selected location.</"
+"i>"
+msgstr ""
+"<i>Предупреждение: копирането / инсталирането изтрива всичко на избраното "
+"място.</i>"
+
+#: src/sli.ui:413
+msgid "Copy location:"
+msgstr "Място за копиране:"
+
+#: src/sli.ui:452
+msgid "click here if you want to copy system to usb"
+msgstr "щракнете тук, ако искате да копирате системата на USB"
+
+#: src/sli.ui:475
+msgid "Copy live system to usb"
+msgstr "Копиране на живата (live) система на USB"
+
+#: src/sli.ui:501 src/sli.ui:514
+msgid "Choose the filesystem type to format usb."
+msgstr "Изберете типа на файловата система за форматиране на USB."
+
+#: src/sli.ui:502 src/sli.ui:631
+msgid "Filesystem Type:"
+msgstr "Тип файлова система:"
+
+#: src/sli.ui:571
+msgid "Install (e)LiLo"
+msgstr "Инсталиране на (e)LiLo"
+
+#: src/sli.ui:575
+msgid "check this if you want to install (e)Lilo boot loader"
+msgstr "отметнете това, ако искате да инсталирате програмата за начално зареждане (e)Lilo"
+
+#: src/sli.ui:589 src/sli.ui:622
+msgid "choose the Linux partition to hold the main directory tree."
+msgstr "изберете Linux дяла, който да съдържа основното дърво с директории."
+
+#: src/sli.ui:605
+msgid "Install Grub"
+msgstr "Инсталиране на Grub"
+
+#: src/sli.ui:609
+msgid "check this if you want to install Grub boot loader"
+msgstr "отметнете това, ако искате да инсталирате програмата за начално зареждане Grub"
+
+#: src/sli.ui:623
+msgid "Install location:"
+msgstr "Място за инсталиране:"
+
+#: src/sli.ui:630 src/sli.ui:642
+msgid "Choose the filesystem type to format partition(s)."
+msgstr "Изберете типа на файловата система за форматиране на дяла(овете)."
+
+#: src/sli.ui:663 src/sli.ui:676
+msgid ""
+"If you want to use a home partition to another disk then choose one from "
+"here.\n"
+"Otherwise leave it empty."
+msgstr ""
+"Ако искате да използвате home дял на друг диск, изберете такъв оттук.\n"
+"В противен случай оставете полето празно."
+
+#: src/sli.ui:665
+msgid "Home location:"
+msgstr "Място на Home:"
+
+#: src/sli.ui:695
+msgid "Format Ηome"
+msgstr "Форматиране на Home"
+
+#: src/sli.ui:699
+msgid "check this if you want to format /home partition"
+msgstr "отметнете това, ако искате да форматирате дяла /home"
+
+#: src/sli.ui:720
+msgid ""
+"click here if you want to install system to internal or external ssd disk or "
+"a USB stick "
+msgstr ""
+"щракнете тук, ако искате да инсталирате системата на вътрешен или външен SSD "
+"диск или на USB флаш памет "
+
+#: src/sli.ui:742
+msgid "Install live system"
+msgstr "Инсталиране на живата (live) система"
+
+#: src/sli.ui:806
+msgid "Actions needed before proceeding with system installation.\n"
+msgstr ""
+"Действия, необходими преди да продължите с инсталирането на системата.\n"
+
+#: src/sli.ui:832
+msgid "System clock"
+msgstr "Системен часовник"
+
+#: src/sli.ui:836
+msgid "Please set the time, date and time zone:"
+msgstr "Моля, задайте часа, датата и часовата зона:"
+
+#: src/sli.ui:895 src/sli.ui:3002
+msgid "Language"
+msgstr "Език"
+
+#: src/sli.ui:899
+msgid "Select a default system locale."
+msgstr "Изберете системен локал по подразбиране."
+
+#: src/sli.ui:923
+msgid "keyboard"
+msgstr "клавиатура"
+
+#: src/sli.ui:927
+msgid "Select your preferred keyboard type."
+msgstr "Изберете предпочитания от вас тип клавиатура."
+
+#: src/sli.ui:963
+msgid ""
+"Set root password, define login name, choose a password to be coupled with "
+"your\n"
+"login name."
+msgstr ""
+"Задайте парола за root, определете потребителско име и изберете парола към вашето\n"
+"потребителско име."
+#: src/sli.ui:997
+msgid "root password"
+msgstr "парола за root"
+
+#: src/sli.ui:1004
+msgid "user name"
+msgstr "потребителско име"
+
+#: src/sli.ui:1015
+msgid "user password"
+msgstr "потребителска парола"
+
+#: src/sli.ui:1026
+msgid ""
+"Here you must define your login name which should only include\n"
+"alphanumerical characters with no space or upper case letters."
+msgstr ""
+"Тук трябва да определите вашето име за вход, което трябва да съдържа само\n"
+"буквено-цифрови знаци без интервали и главни букви."
+
+#: src/sli.ui:1043
+msgid ""
+"Choose a password or passphrase to be coupled with your\n"
+"login name. Your password or passprase should include a mix\n"
+"of upper and lower case letters, numbers, and even symbols\n"
+"(such as the @, !, and &)"
+msgstr ""
+"Изберете парола или паролна фраза към вашето\n"
+"име за вход. Вашата парола или паролна фраза трябва да включва комбинация\n"
+"от главни и малки букви, цифри и дори символи\n"
+"(като @, ! и &)"
+
+#: src/sli.ui:1063
+msgid ""
+"On Linux systems, the superuser, or root, is a special user\n"
+"account used for system administration. Here you must set\n"
+"its password or passphrase. Remember, this password or\n"
+"passphrase should include a mix of upper and lower case\n"
+"letters, numbers, and even symbols (such as the @, !, and &)"
+msgstr ""
+"В Linux системите суперпотребителят, или root, е специален потребителски\n"
+"акаунт, използван за системно администриране. Тук трябва да зададете\n"
+"неговата парола или паролна фраза. Не забравяйте, че тази парола или\n"
+"паролна фраза трябва да включва комбинация от главни и малки\n"
+"букви, цифри и дори символи (като @, ! и &)"
+
+#: src/sli.ui:1082
+msgid ""
+"Here you must retype the superuser (root) password as a\n"
+"confirmation of your choice."
+msgstr ""
+"Тук трябва да въведете повторно паролата на суперпотребителя (root) за\n"
+"потвърждение на вашия избор."
+
+#: src/sli.ui:1098
+msgid ""
+"Here you must retype your password as\n"
+"a confirmation of your choice."
+msgstr ""
+"Тук трябва да въведете повторно вашата парола за\n"
+"потвърждение на вашия избор."
+
+#: src/sli.ui:1114 src/sli.ui:1130
+msgid "visible"
+msgstr "видима"
+
+#: src/sli.ui:1118 src/sli.ui:1134
+msgid ""
+"Check this box if you want to be able to see the password\n"
+"you are typing."
+msgstr ""
+"Поставете отметка в това квадратче, ако искате да виждате паролата,\n"
+"която въвеждате."
+
+#: src/sli.ui:1172
+msgid "Choose installation mode"
+msgstr "Изберете режим на инсталиране"
+
+#: src/sli.ui:1197
+msgid "core installation"
+msgstr "минимална (core) инсталация"
+
+#: src/sli.ui:1201
+msgid ""
+"Core installation:\n"
+"Only the minimum essentials for a console system to start are\n"
+"included. A graphical environment is not provided. This is ideal\n"
+"if you are an experienced user and want to customize your\n"
+"installation for any specific purpose, such as a web server.\n"
+"file server etc. "
+msgstr ""
+"Минимална (Core) инсталация:\n"
+"Включени са само най-необходимите компоненти за стартиране на конзолна "
+"система.\n"
+"Не се предоставя графична среда. Това е идеален вариант,\n"
+"ако сте опитен потребител и искате да персонализирате вашата\n"
+"инсталация за конкретна цел, като например уеб сървър,\n"
+"файлов сървър и др. "
+
+#: src/sli.ui:1219
+msgid "basic installation"
+msgstr "основна (basic) инсталация"
+
+#: src/sli.ui:1223
+msgid ""
+"Basic installation:\n"
+"This installs only a basic desktop environment, with very few\n"
+"extra applications installed on top, such as a web browser and\n"
+"the gslapt package manager. Ideal for advanced users that\n"
+"would like to install a lightweight system and add their own\n"
+"choice of applications."
+msgstr ""
+"Основна (Basic) инсталация:\n"
+"Инсталира само основна работна среда с много малко\n"
+"допълнителни приложения, като например уеб браузър и\n"
+"мениджъра на пакети gslapt. Идеална за напреднали потребители, които\n"
+"биха искали да инсталират лека система и да добавят свой собствен\n"
+"избор от приложения."
+
+#: src/sli.ui:1241
+msgid "full installation"
+msgstr "пълна (full) инсталация"
+
+#: src/sli.ui:1245
+msgid ""
+"Full installation:\n"
+"Everything that is included in the iso is installed. That includes \n"
+"a complete desktop environment\n"
+"and a complete selection of matching applications,\n"
+"always following the \\\"one application per task\\ rationale. "
+msgstr ""
+"Пълна (Full) инсталация:\n"
+"Инсталира се всичко, което е включено в ISO образа. Това включва \n"
+"пълна работна среда\n"
+"и пълен набор от подходящи приложения,\n"
+"винаги следвайки принципа \\\"едно приложение за всяка задача\\\". "
+
+#: src/sli.ui:1321
+msgid "About"
+msgstr "Относно"
+
+#: src/sli.ui:2008
+msgid "translator-credits"
+msgstr "translator-credits"
+
+#: src/sli.ui:2034
+msgid "Date and time settings"
+msgstr "Настройки на датата и часа"
+
+#: src/sli.ui:2103
+msgid "Keep clock synchronized with internet servers"
+msgstr "Поддържане на часовника синхронизиран с интернет сървъри"
+
+#: src/sli.ui:2129
+msgid "Synchronize now"
+msgstr "Синхронизиране сега"
+
+#: src/sli.ui:2157
+msgid "Time Zone:"
+msgstr "Часова зона:"
+
+#: src/sli.ui:2190
+msgid "Select time zone..."
+msgstr "Избор на часова зона..."
+
+#: src/sli.ui:2212
+msgid "Hardware clock is set to Coordinated Universal Time (UTC)"
+msgstr "Хардуерният часовник е настроен на Координирано универсално време (UTC)"
+
+#: src/sli.ui:2340
+msgid "Time:"
+msgstr "Час:"
+
+#: src/sli.ui:2351
+msgid "Date:"
+msgstr "Дата:"
+
+#: src/sli.ui:2385
+msgid ""
+"Cannot install Grub boot loader on an xfs filesystem. System will not "
+"boot. \n"
+"Choose (e)Lilo instead. Please verify and correct."
+msgstr ""
+"Не може да се инсталира програмата за начално зареждане Grub върху xfs "
+"файлова система. Системата няма да се стартира. \n"
+"Изберете (e)Lilo вместо това. Моля, проверете и коригирайте."
+
+#: src/sli.ui:2427
+msgid ""
+"Cannot install both (e)Lilo and Grub boot loaders. Please verify and correct."
+msgstr ""
+"Не могат да се инсталират едновременно програмите за начално зареждане "
+"((e)Lilo и Grub). Моля, проверете и коригирайте."
+
+#: src/sli.ui:2464 src/sli.ui:2512
+msgid "sli"
+msgstr "sli"
+
+#: src/sli.ui:2474
+msgid "Error encountered."
+msgstr "Възникна грешка."
+
+#: src/sli.ui:2521
+msgid "Installation completed."
+msgstr "Инсталирането завърши."
+
+#: src/sli.ui:2566
+msgid "Your two root password entries do not match. Please verify and correct."
+msgstr ""
+"Двете въведени пароли за root не съвпадат. Моля, проверете и коригирайте."
+
+#: src/sli.ui:2610
+msgid "Your two user password entries do not match. Please verify and correct."
+msgstr ""
+"Двете въведени потребителски пароли не съвпадат. Моля, проверете и "
+"коригирайте."
+
+#: src/sli.ui:2654
+msgid ""
+"root password, user name and user password entries \n"
+"cannot be emtpy.\n"
+"root password and user password should have at least 5 characters\n"
+"\n"
+"Please verify and correct.\n"
+msgstr ""
+"Полетата за парола за root, потребителско име и потребителска парола \n"
+"не могат да бъдат празни.\n"
+"Паролата за root и потребителската парола трябва да съдържат поне 5 знака.\n"
+"\n"
+"Моля, проверете и коригирайте.\n"
+
+#: src/sli.ui:2696
+msgid "Keyboard settings"
+msgstr "Настройки на клавиатурата"
+
+#: src/sli.ui:2775
+msgid "Please select your preferred keyboard type and map."
+msgstr "Моля, изберете предпочитания от вас тип и подредба на клавиатурата."
+
+#: src/sli.ui:2813
+msgid "keyboard type"
+msgstr "тип клавиатура"
+
+#: src/sli.ui:2849
+msgid "keyboard map"
+msgstr "подредба на клавиатурата"
+
+#: src/sli.ui:2885
+msgid "System language"
+msgstr "Системен език"
+
+#: src/sli.ui:2965
+msgid "Please select a default system locale."
+msgstr "Моля, изберете системен локал по подразбиране."
+
+#: src/sli.ui:3014
+msgid "Locale"
+msgstr "Локал"
+
+#: src/sli.ui:3042
+msgid "Select time zone"
+msgstr "Избор на часова зона"
+
+#: src/sli.ui:3108
+msgid "Please select your time zone:"
+msgstr "Моля, изберете вашата часова зона:"
+
+#: src/sli.ui:3147
+msgid "General area"
+msgstr "Общ регион"
+
+#: src/sli.ui:3183
+msgid "Location"
+msgstr "Местоположение"
+
+#: src/sli.ui:3223
+msgid "Error: system is not live."
+msgstr "Грешка: системата не е в жив (live) режим."
+
+#: src/sli.desktop.in.h:1 src/sli-kde.desktop.in.h:1
+msgid "Slackel-Live Installation"
+msgstr "Инсталиране на Slackel-Live"

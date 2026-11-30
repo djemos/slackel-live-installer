@@ -1,0 +1,519 @@
+# Simplified Chinese translation for Slackel Live Installer (SLI).
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-04-21 20:49+0300\n"
+"PO-Revision-Date: 2026-11-30 17:58+0200\n"
+"Last-Translator: Dimitris Tzemos <dijemos@gmail.com>\n"
+"Language-Team: Chinese (Simplified) <i18n-zh@googlegroups.com>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/sli.ui:78
+msgid "azerty"
+msgstr "azerty"
+
+#: src/sli.ui:81
+msgid "dvorak"
+msgstr "dvorak"
+
+#: src/sli.ui:84
+msgid "olpc"
+msgstr "olpc"
+
+#: src/sli.ui:87
+msgid "qwerty"
+msgstr "qwerty"
+
+#: src/sli.ui:90
+msgid "qwertz"
+msgstr "qwertz"
+
+#: src/sli.ui:113
+msgid "btrfs"
+msgstr "btrfs"
+
+#: src/sli.ui:116
+msgid "ext2"
+msgstr "ext2"
+
+#: src/sli.ui:119 src/sli.ui:145
+msgid "ext3"
+msgstr "ext3"
+
+#: src/sli.ui:122
+msgid "ext4"
+msgstr "ext4"
+
+#: src/sli.ui:125
+msgid "jfs"
+msgstr "jfs"
+
+#: src/sli.ui:128
+msgid "reiserfs"
+msgstr "reiserfs"
+
+#: src/sli.ui:131
+msgid "xfs"
+msgstr "xfs"
+
+#: src/sli.ui:142
+msgid "vfat"
+msgstr "vfat"
+
+#: src/sli.ui:177
+msgid "Slackel Installation"
+msgstr "Slackel 安装"
+
+#: src/sli.ui:198
+msgid "_File"
+msgstr "文件(_F)"
+
+#: src/sli.ui:228
+msgid "_Help"
+msgstr "帮助(_H)"
+
+#: src/sli.ui:252
+msgid "_Slackel Startup Guide"
+msgstr "_Slackel 启动指南"
+
+#: src/sli.ui:260
+msgid "S_tartup_Guide"
+msgstr "启动指南(_T)"
+
+#: src/sli.ui:345
+msgid "Partitions"
+msgstr "分区"
+
+#: src/sli.ui:349
+msgid ""
+"Important!\n"
+"\n"
+"Slackel needs, at the very minimum, one swap partition\n"
+"and one Linux partition to hold its main directory tree.\n"
+"\n"
+"If you do not already have these needed partitions ready, \n"
+"you should now click on the button 'Partitions'\n"
+"in order to create them. Be aware that partitioning a disk\n"
+"drive is a delicate operation which could lead to data loss\n"
+"if not performed cautiously. It is therefore highly advisable\n"
+"to backup important data before starting this procedure."
+msgstr ""
+"重要提示！\n"
+"\n"
+"Slackel 至少需要一个交换分区（swap）\n"
+"和一个用于存放主目录树的 Linux 分区。\n"
+"\n"
+"如果您尚未准备好这些必需的分区，\n"
+"请立即点击“分区”按钮\n"
+"以创建它们。请注意，磁盘分区\n"
+"是一项精细的操作，如果操作不慎\n"
+"可能会导致数据丢失。因此，强烈建议\n"
+"在开始此过程之前备份重要数据。"
+
+#: src/sli.ui:388
+msgid ""
+"<i>Warning: copy / installation wipes everything on the selected location.</"
+"i>"
+msgstr ""
+"<i>警告：复制 / 安装将会清除所选位置上的所有数据。</i>"
+
+#: src/sli.ui:413
+msgid "Copy location:"
+msgstr "复制位置："
+
+#: src/sli.ui:452
+msgid "click here if you want to copy system to usb"
+msgstr "如果您想将系统复制到 USB 设备，请点击此处"
+
+#: src/sli.ui:475
+msgid "Copy live system to usb"
+msgstr "将 Live 系统复制到 USB"
+
+#: src/sli.ui:501 src/sli.ui:514
+msgid "Choose the filesystem type to format usb."
+msgstr "选择用于格式化 USB 设备的文件系统类型。"
+
+#: src/sli.ui:502 src/sli.ui:631
+msgid "Filesystem Type:"
+msgstr "文件系统类型："
+
+#: src/sli.ui:571
+msgid "Install (e)LiLo"
+msgstr "安装 (e)LiLo"
+
+#: src/sli.ui:575
+msgid "check this if you want to install (e)Lilo boot loader"
+msgstr "如果您想安装 (e)Lilo 引导加载程序，请勾选此项"
+
+#: src/sli.ui:589 src/sli.ui:622
+msgid "choose the Linux partition to hold the main directory tree."
+msgstr "选择用于存放主目录树的 Linux 分区。"
+
+#: src/sli.ui:605
+msgid "Install Grub"
+msgstr "安装 Grub"
+
+#: src/sli.ui:609
+msgid "check this if you want to install Grub boot loader"
+msgstr "如果您想安装 Grub 引导加载程序，请勾选此项"
+
+#: src/sli.ui:623
+msgid "Install location:"
+msgstr "安装位置："
+
+#: src/sli.ui:630 src/sli.ui:642
+msgid "Choose the filesystem type to format partition(s)."
+msgstr "选择用于格式化分区的文件系统类型。"
+
+#: src/sli.ui:663 src/sli.ui:676
+msgid ""
+"If you want to use a home partition to another disk then choose one from "
+"here.\n"
+"Otherwise leave it empty."
+msgstr ""
+"如果您想使用位于其他磁盘上的 home 分区，请在此处选择。\n"
+"否则请留空。"
+
+#: src/sli.ui:665
+msgid "Home location:"
+msgstr "Home 位置："
+
+#: src/sli.ui:695
+msgid "Format Ηome"
+msgstr "格式化 Home"
+
+#: src/sli.ui:699
+msgid "check this if you want to format /home partition"
+msgstr "如果您想格式化 /home 分区，请勾选此项"
+
+#: src/sli.ui:720
+msgid ""
+"click here if you want to install system to internal or external ssd disk or "
+"a USB stick "
+msgstr ""
+"如果您想将系统安装到内置或外置 SSD 硬盘或 USB 闪存盘，请点击此处 "
+
+#: src/sli.ui:742
+msgid "Install live system"
+msgstr "安装 Live 系统"
+
+#: src/sli.ui:806
+msgid "Actions needed before proceeding with system installation.\n"
+msgstr ""
+"继续进行系统安装前需要执行的操作。\n"
+
+#: src/sli.ui:832
+msgid "System clock"
+msgstr "系统时钟"
+
+#: src/sli.ui:836
+msgid "Please set the time, date and time zone:"
+msgstr "请设置时间、日期和时区："
+
+#: src/sli.ui:895 src/sli.ui:3002
+msgid "Language"
+msgstr "语言"
+
+#: src/sli.ui:899
+msgid "Select a default system locale."
+msgstr "选择默认的系统区域设置（Locale）。"
+
+#: src/sli.ui:923
+msgid "keyboard"
+msgstr "键盘"
+
+#: src/sli.ui:927
+msgid "Select your preferred keyboard type."
+msgstr "选择您偏好的键盘类型。"
+
+#: src/sli.ui:963
+msgid ""
+"Set root password, define login name, choose a password to be coupled with "
+"your\n"
+"login name."
+msgstr ""
+"设置 root 密码，定义登录名，并为您的登录名\n"
+"选择一个匹配的密码。"
+#: src/sli.ui:997
+msgid "root password"
+msgstr "root 密码"
+
+#: src/sli.ui:1004
+msgid "user name"
+msgstr "用户名"
+
+#: src/sli.ui:1015
+msgid "user password"
+msgstr "用户密码"
+
+#: src/sli.ui:1026
+msgid ""
+"Here you must define your login name which should only include\n"
+"alphanumerical characters with no space or upper case letters."
+msgstr ""
+"在此处您必须定义您的登录名，该名称只能包含\n"
+"字母和数字字符，不能包含空格或大写字母。"
+
+#: src/sli.ui:1043
+msgid ""
+"Choose a password or passphrase to be coupled with your\n"
+"login name. Your password or passprase should include a mix\n"
+"of upper and lower case letters, numbers, and even symbols\n"
+"(such as the @, !, and &)"
+msgstr ""
+"选择一个与您的登录名关联的密码或密码短语。\n"
+"您的密码或密码短语应包含大小写字母、\n"
+"数字甚至符号（例如 @、! 和 &）的组合"
+
+#: src/sli.ui:1063
+msgid ""
+"On Linux systems, the superuser, or root, is a special user\n"
+"account used for system administration. Here you must set\n"
+"its password or passphrase. Remember, this password or\n"
+"passphrase should include a mix of upper and lower case\n"
+"letters, numbers, and even symbols (such as the @, !, and &)"
+msgstr ""
+"在 Linux 系统中，超级用户（即 root）是用于系统管理的\n"
+"特殊用户账户。在此处您必须设置其密码或密码短语。\n"
+"请记住，此密码或密码短语应包含大小写字母、\n"
+"数字甚至符号（例如 @、! 和 &）的组合"
+
+#: src/sli.ui:1082
+msgid ""
+"Here you must retype the superuser (root) password as a\n"
+"confirmation of your choice."
+msgstr ""
+"在此处您必须再次输入超级用户（root）密码，\n"
+"以确认您的选择。"
+
+#: src/sli.ui:1098
+msgid ""
+"Here you must retype your password as\n"
+"a confirmation of your choice."
+msgstr ""
+"在此处您必须再次输入您的密码，\n"
+"以确认您的选择。"
+
+#: src/sli.ui:1114 src/sli.ui:1130
+msgid "visible"
+msgstr "可见"
+
+#: src/sli.ui:1118 src/sli.ui:1134
+msgid ""
+"Check this box if you want to be able to see the password\n"
+"you are typing."
+msgstr ""
+"如果您希望能够看到正在输入的密码，\n"
+"请勾选此复选框。"
+
+#: src/sli.ui:1172
+msgid "Choose installation mode"
+msgstr "选择安装模式"
+
+#: src/sli.ui:1197
+msgid "core installation"
+msgstr "核心安装 (core)"
+
+#: src/sli.ui:1201
+msgid ""
+"Core installation:\n"
+"Only the minimum essentials for a console system to start are\n"
+"included. A graphical environment is not provided. This is ideal\n"
+"if you are an experienced user and want to customize your\n"
+"installation for any specific purpose, such as a web server.\n"
+"file server etc. "
+msgstr ""
+"核心安装 (Core)：\n"
+"仅包含启动控制台系统所需的最基本组件。\n"
+"不提供图形界面环境。如果您是有经验的用户，\n"
+"并希望针对特定用途（例如 Web 服务器、\n"
+"文件服务器等）自定义安装，这将是理想之选。 "
+
+#: src/sli.ui:1219
+msgid "basic installation"
+msgstr "基本安装 (basic)"
+
+#: src/sli.ui:1223
+msgid ""
+"Basic installation:\n"
+"This installs only a basic desktop environment, with very few\n"
+"extra applications installed on top, such as a web browser and\n"
+"the gslapt package manager. Ideal for advanced users that\n"
+"would like to install a lightweight system and add their own\n"
+"choice of applications."
+msgstr ""
+"基本安装 (Basic)：\n"
+"仅安装基础桌面环境以及极少数的额外应用程序，\n"
+"例如 Web 浏览器和 gslapt 软件包管理器。\n"
+"非常适合希望安装轻量级系统并自行添加\n"
+"所需应用程序的高级用户。"
+
+#: src/sli.ui:1241
+msgid "full installation"
+msgstr "完整安装 (full)"
+
+#: src/sli.ui:1245
+msgid ""
+"Full installation:\n"
+"Everything that is included in the iso is installed. That includes \n"
+"a complete desktop environment\n"
+"and a complete selection of matching applications,\n"
+"always following the \\\"one application per task\\ rationale. "
+msgstr ""
+"完整安装 (Full)：\n"
+"安装 ISO 镜像中包含的所有内容。这包括 \n"
+"完整的桌面环境\n"
+"以及全套配套应用程序，\n"
+"始终遵循\\\"每项任务一个应用程序\\\"的原则。 "
+
+#: src/sli.ui:1321
+msgid "About"
+msgstr "关于"
+
+#: src/sli.ui:2008
+msgid "translator-credits"
+msgstr "translator-credits"
+
+#: src/sli.ui:2034
+msgid "Date and time settings"
+msgstr "日期和时间设置"
+
+#: src/sli.ui:2103
+msgid "Keep clock synchronized with internet servers"
+msgstr "保持时钟与互联网服务器同步"
+
+#: src/sli.ui:2129
+msgid "Synchronize now"
+msgstr "立即同步"
+
+#: src/sli.ui:2157
+msgid "Time Zone:"
+msgstr "时区："
+
+#: src/sli.ui:2190
+msgid "Select time zone..."
+msgstr "选择时区..."
+
+#: src/sli.ui:2212
+msgid "Hardware clock is set to Coordinated Universal Time (UTC)"
+msgstr "硬件时钟设置为协调世界时 (UTC)"
+
+#: src/sli.ui:2340
+msgid "Time:"
+msgstr "时间："
+
+#: src/sli.ui:2351
+msgid "Date:"
+msgstr "日期："
+
+#: src/sli.ui:2385
+msgid ""
+"Cannot install Grub boot loader on an xfs filesystem. System will not "
+"boot. \n"
+"Choose (e)Lilo instead. Please verify and correct."
+msgstr ""
+"无法在 xfs 文件系统上安装 Grub 引导加载程序。系统将无法启动。 \n"
+"请改选 (e)Lilo。请核实并更正。"
+
+#: src/sli.ui:2427
+msgid ""
+"Cannot install both (e)Lilo and Grub boot loaders. Please verify and correct."
+msgstr ""
+"无法同时安装 (e)Lilo 和 Grub 引导加载程序。请核实并更正。"
+
+#: src/sli.ui:2464 src/sli.ui:2512
+msgid "sli"
+msgstr "sli"
+
+#: src/sli.ui:2474
+msgid "Error encountered."
+msgstr "遇到错误。"
+
+#: src/sli.ui:2521
+msgid "Installation completed."
+msgstr "安装完成。"
+
+#: src/sli.ui:2566
+msgid "Your two root password entries do not match. Please verify and correct."
+msgstr ""
+"您输入的两次 root 密码不匹配。请核实并更正。"
+
+#: src/sli.ui:2610
+msgid "Your two user password entries do not match. Please verify and correct."
+msgstr ""
+"您输入的两次用户密码不匹配。请核实并更正。"
+
+#: src/sli.ui:2654
+msgid ""
+"root password, user name and user password entries \n"
+"cannot be emtpy.\n"
+"root password and user password should have at least 5 characters\n"
+"\n"
+"Please verify and correct.\n"
+msgstr ""
+"root 密码、用户名和用户密码条目 \n"
+"不能为空。\n"
+"root 密码和用户密码至少应包含 5 个字符\n"
+"\n"
+"请核实并更正。\n"
+
+#: src/sli.ui:2696
+msgid "Keyboard settings"
+msgstr "键盘设置"
+
+#: src/sli.ui:2775
+msgid "Please select your preferred keyboard type and map."
+msgstr "请选择您偏好的键盘类型和键盘映射。"
+
+#: src/sli.ui:2813
+msgid "keyboard type"
+msgstr "键盘类型"
+
+#: src/sli.ui:2849
+msgid "keyboard map"
+msgstr "键盘映射"
+
+#: src/sli.ui:2885
+msgid "System language"
+msgstr "系统语言"
+
+#: src/sli.ui:2965
+msgid "Please select a default system locale."
+msgstr "请选择默认的系统区域设置（Locale）。"
+
+#: src/sli.ui:3014
+msgid "Locale"
+msgstr "区域设置 (Locale)"
+
+#: src/sli.ui:3042
+msgid "Select time zone"
+msgstr "选择时区"
+
+#: src/sli.ui:3108
+msgid "Please select your time zone:"
+msgstr "请选择您的时区："
+
+#: src/sli.ui:3147
+msgid "General area"
+msgstr "大致区域"
+
+#: src/sli.ui:3183
+msgid "Location"
+msgstr "位置"
+
+#: src/sli.ui:3223
+msgid "Error: system is not live."
+msgstr "错误：系统未处于 Live 模式。"
+
+#: src/sli.desktop.in.h:1 src/sli-kde.desktop.in.h:1
+msgid "Slackel-Live Installation"
+msgstr "Slackel-Live 安装"

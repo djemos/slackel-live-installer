@@ -1,44 +1,41 @@
-# SOME DESCRIPTIVE TITLE.
+# German translation for Slackel Live Installer (SLI).
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-# Translators:
-# Marek Srejma (Sam) <sam@manjaro.org>, 2017
+#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: slackel-live-installer\n"
+"Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-04-21 20:49+0300\n"
-"PO-Revision-Date: 2025-04-21 20:51+0300\n"
+"PO-Revision-Date: 2026-11-30 17:43+0200\n"
 "Last-Translator: Dimitris Tzemos <dijemos@gmail.com>\n"
-"Language-Team: German (http://www.transifex.com/djemos/slackel-live-"
-"installer/language/de/)\n"
+"Language-Team: German <de@li.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.5\n"
 
 #: src/sli.ui:78
 msgid "azerty"
-msgstr ""
+msgstr "azerty"
 
 #: src/sli.ui:81
 msgid "dvorak"
-msgstr ""
+msgstr "dvorak"
 
 #: src/sli.ui:84
 msgid "olpc"
-msgstr ""
+msgstr "olpc"
 
 #: src/sli.ui:87
 msgid "qwerty"
-msgstr ""
+msgstr "qwerty"
 
 #: src/sli.ui:90
 msgid "qwertz"
-msgstr ""
+msgstr "qwertz"
 
 #: src/sli.ui:113
 msgid "btrfs"
@@ -74,23 +71,23 @@ msgstr "vfat"
 
 #: src/sli.ui:177
 msgid "Slackel Installation"
-msgstr "Slackel Installation"
+msgstr "Slackel-Installation"
 
 #: src/sli.ui:198
 msgid "_File"
-msgstr "_File"
+msgstr "_Datei"
 
 #: src/sli.ui:228
 msgid "_Help"
-msgstr "_Help"
+msgstr "_Hilfe"
 
 #: src/sli.ui:252
 msgid "_Slackel Startup Guide"
-msgstr ""
+msgstr "_Slackel-Starthandbuch"
 
 #: src/sli.ui:260
 msgid "S_tartup_Guide"
-msgstr ""
+msgstr "S_tarthandbuch"
 
 #: src/sli.ui:345
 msgid "Partitions"
@@ -112,31 +109,31 @@ msgid ""
 msgstr ""
 "Wichtig!\n"
 "\n"
-"Slackel braucht zumindest eine Swap-Partition und eine\n"
-"Linux-Partition für den Hauptverzeichnisbaum.\n"
+"Slackel benötigt mindestens eine Swap-Partition\n"
+"und eine Linux-Partition für den Hauptverzeichnisbaum.\n"
 "\n"
-"Falls diese Partitionen nicht bereits vorhanden sind, sollte jetzt die\n"
-"Schaltfläche 'Partitionen' angeklickt werden, um sie anzulegen.\n"
-"Dabei ist zu beachten, dass das Partitionieren eines Speichermediums\n"
-"eine heikle Operation ist, die bei Nachlässigkeit zu Datenverlust führen\n"
-"kann. Deshalb wird vor Beginn dieser Prozedur dringend eine Sicherung\n"
-"wichtiger Daten empfohlen."
+"Falls diese erforderlichen Partitionen noch nicht vorhanden sind,\n"
+"klicken Sie jetzt auf die Schaltfläche ‚Partitionen‘,\n"
+"um sie zu erstellen. Beachten Sie, dass die Partitionierung eines\n"
+"Datenträgers ein heikler Vorgang ist, der bei unvorsichtiger Ausführung\n"
+"zu Datenverlust führen kann. Es wird daher dringend empfohlen,\n"
+"wichtige Daten vor Beginn dieses Vorgangs zu sichern."
 
 #: src/sli.ui:388
 msgid ""
 "<i>Warning: copy / installation wipes everything on the selected location.</"
 "i>"
 msgstr ""
-"<i>Warnung: Kopie / Installation löscht alles vom ausgewählten "
-"Speichermedium.</i>"
+"<i>Warnung: Das Kopieren / Installieren löscht alle Daten am ausgewählten "
+"Speicherort.</i>"
 
 #: src/sli.ui:413
 msgid "Copy location:"
-msgstr "Speichermedium kopieren:"
+msgstr "Kopierziel:"
 
 #: src/sli.ui:452
 msgid "click here if you want to copy system to usb"
-msgstr "Hier klicken, um das System auf USB zu kopieren"
+msgstr "Hier klicken, um das System auf einen USB-Stick zu kopieren"
 
 #: src/sli.ui:475
 msgid "Copy live system to usb"
@@ -144,7 +141,7 @@ msgstr "Live-System auf USB kopieren"
 
 #: src/sli.ui:501 src/sli.ui:514
 msgid "Choose the filesystem type to format usb."
-msgstr "Dateisystemtyp zum Formatieren des USB auswählen."
+msgstr "Wählen Sie den Dateisystemtyp zum Formatieren des USB-Sticks."
 
 #: src/sli.ui:502 src/sli.ui:631
 msgid "Filesystem Type:"
@@ -152,33 +149,31 @@ msgstr "Dateisystemtyp:"
 
 #: src/sli.ui:571
 msgid "Install (e)LiLo"
-msgstr "Installiere (e)LiLo"
+msgstr "(e)LiLo installieren"
 
 #: src/sli.ui:575
 msgid "check this if you want to install (e)Lilo boot loader"
-msgstr "Auswählen, um den Urlader (e)LiLo zu installieren."
+msgstr "Aktivieren Sie dies, um den Bootloader (e)Lilo zu installieren"
 
 #: src/sli.ui:589 src/sli.ui:622
 msgid "choose the Linux partition to hold the main directory tree."
-msgstr "Auswahl der Linux-Partition für den Hauptverzeichnisbaum."
+msgstr "Wählen Sie die Linux-Partition für den Hauptverzeichnisbaum."
 
 #: src/sli.ui:605
 msgid "Install Grub"
-msgstr "GRUB installieren"
+msgstr "Grub installieren"
 
 #: src/sli.ui:609
 msgid "check this if you want to install Grub boot loader"
-msgstr "Auswählen, um den Urlader GRUB zu installieren"
+msgstr "Aktivieren Sie dies, um den Bootloader Grub zu installieren"
 
 #: src/sli.ui:623
 msgid "Install location:"
-msgstr "Speichermedium installieren:"
+msgstr "Installationsziel:"
 
 #: src/sli.ui:630 src/sli.ui:642
 msgid "Choose the filesystem type to format partition(s)."
-msgstr ""
-"Auswahl des Dateisystemtyps, mit dem die Partition(en) formatiert wird/"
-"werden."
+msgstr "Wählen Sie den Dateisystemtyp zum Formatieren der Partition(en)."
 
 #: src/sli.ui:663 src/sli.ui:676
 msgid ""
@@ -186,13 +181,13 @@ msgid ""
 "here.\n"
 "Otherwise leave it empty."
 msgstr ""
-"Falls für die Home-Partition ein anderes Speichermedium verwendet wird, "
-"eines hier wählen.\n"
-"Andernfalls leer lassen."
+"Wenn Sie eine Home-Partition auf einem anderen Datenträger verwenden möchten, "
+"wählen Sie diese hier aus.\n"
+"Lassen Sie das Feld andernfalls leer."
 
 #: src/sli.ui:665
 msgid "Home location:"
-msgstr "Speichermedium für Home:"
+msgstr "Home-Speicherort:"
 
 #: src/sli.ui:695
 msgid "Format Ηome"
@@ -200,13 +195,15 @@ msgstr "Home formatieren"
 
 #: src/sli.ui:699
 msgid "check this if you want to format /home partition"
-msgstr "Auswählen zum Formatieren der /home-Partition"
+msgstr "Aktivieren Sie dies, um die /home-Partition zu formatieren"
 
 #: src/sli.ui:720
 msgid ""
 "click here if you want to install system to internal or external ssd disk or "
 "a USB stick "
-msgstr "Hier klicken, um das System auf Festplatte zu installieren"
+msgstr ""
+"Hier klicken, um das System auf einer internen oder externen SSD oder einem "
+"USB-Stick zu installieren "
 
 #: src/sli.ui:742
 msgid "Install live system"
@@ -214,31 +211,32 @@ msgstr "Live-System installieren"
 
 #: src/sli.ui:806
 msgid "Actions needed before proceeding with system installation.\n"
-msgstr "Benötigte Aktionen vor der Installation des Systems.\n"
+msgstr ""
+"Erforderliche Schritte vor dem Fortfahren mit der Systeminstallation.\n"
 
 #: src/sli.ui:832
 msgid "System clock"
-msgstr ""
+msgstr "Systemuhr"
 
 #: src/sli.ui:836
 msgid "Please set the time, date and time zone:"
-msgstr ""
+msgstr "Bitte stellen Sie Uhrzeit, Datum und Zeitzone ein:"
 
 #: src/sli.ui:895 src/sli.ui:3002
 msgid "Language"
-msgstr ""
+msgstr "Sprache"
 
 #: src/sli.ui:899
 msgid "Select a default system locale."
-msgstr ""
+msgstr "Wählen Sie ein Standard-Systemgebietsschema (Locale)."
 
 #: src/sli.ui:923
 msgid "keyboard"
-msgstr ""
+msgstr "Tastatur"
 
 #: src/sli.ui:927
 msgid "Select your preferred keyboard type."
-msgstr ""
+msgstr "Wählen Sie Ihren bevorzugten Tastaturtyp."
 
 #: src/sli.ui:963
 msgid ""
@@ -246,9 +244,9 @@ msgid ""
 "your\n"
 "login name."
 msgstr ""
-"Root-Passwort einrichten, Login-Namen definieren, Passwort für den Login-"
-"Namen wählen."
-
+"Root-Passwort festlegen, Anmeldenamen definieren und ein Passwort für "
+"Ihren\n"
+"Anmeldenamen wählen."
 #: src/sli.ui:997
 msgid "root password"
 msgstr "Root-Passwort"
@@ -266,8 +264,8 @@ msgid ""
 "Here you must define your login name which should only include\n"
 "alphanumerical characters with no space or upper case letters."
 msgstr ""
-"Hier muss ein Benutzername definiert werden, der nur alphanumerische\n"
-"Zeichen enthalten darf, ohne Leerzeichen oder Großbuchstaben."
+"Hier müssen Sie Ihren Anmeldenamen festlegen. Dieser darf nur\n"
+"alphanumerische Zeichen ohne Leerzeichen oder Großbuchstaben enthalten."
 
 #: src/sli.ui:1043
 msgid ""
@@ -276,9 +274,10 @@ msgid ""
 "of upper and lower case letters, numbers, and even symbols\n"
 "(such as the @, !, and &)"
 msgstr ""
-"Passwort oder Passphrase für den Benutzernamen eingeben.\n"
-"Diese(s) sollte eine Mischung von Groß- und Kleinbuchstaben,\n"
-"Ziffern und auch Symbolen (wie z.B. @, !, und &) enthalten."
+"Wählen Sie ein Passwort oder eine Passphrase für Ihren\n"
+"Anmeldenamen. Ihr Passwort bzw. Ihre Passphrase sollte eine Mischung\n"
+"aus Groß- und Kleinbuchstaben, Zahlen und Sonderzeichen\n"
+"(wie @, ! und &) enthalten"
 
 #: src/sli.ui:1063
 msgid ""
@@ -288,27 +287,27 @@ msgid ""
 "passphrase should include a mix of upper and lower case\n"
 "letters, numbers, and even symbols (such as the @, !, and &)"
 msgstr ""
-"Auf Linux-Systemen ist der Superuser oder Root ein spezielles\n"
-"Benutzerkonto, das zur Administration dient. Hier muss dessen\n"
-"Passwort oder Passphrase eingegeben werden. Auch dieses sollte\n"
-"eine Mischung von Groß- und Kleinbuchstaben, Ziffern und\n"
-"Symbolen (wie z.B. @, !, und &) enthalten."
+"Auf Linux-Systemen ist der Superuser (Root) ein spezielles\n"
+"Benutzerkonto für die Systemadministration. Hier müssen Sie dessen\n"
+"Passwort oder Passphrase festlegen. Denken Sie daran, dass dieses Passwort\n"
+"bzw. diese Passphrase eine Mischung aus Groß- und Kleinbuchstaben,\n"
+"Zahlen und Sonderzeichen (wie @, ! und &) enthalten sollte"
 
 #: src/sli.ui:1082
 msgid ""
 "Here you must retype the superuser (root) password as a\n"
 "confirmation of your choice."
 msgstr ""
-"Hier muss das Root-Passwort erneut eingegeben werden,\n"
-"um die Eingabe zu bestätigen."
+"Geben Sie hier das Superuser-Passwort (Root) zur\n"
+"Bestätigung erneut ein."
 
 #: src/sli.ui:1098
 msgid ""
 "Here you must retype your password as\n"
 "a confirmation of your choice."
 msgstr ""
-"Hier muss das Benutzerpasswort erneut eingegeben werden,\n"
-"um die Eingabe zu bestätigen."
+"Geben Sie hier Ihr Passwort zur\n"
+"Bestätigung erneut ein."
 
 #: src/sli.ui:1114 src/sli.ui:1130
 msgid "visible"
@@ -318,7 +317,9 @@ msgstr "sichtbar"
 msgid ""
 "Check this box if you want to be able to see the password\n"
 "you are typing."
-msgstr "Auswählen, um das Passwort während der Eingabe sichtbar zu machen"
+msgstr ""
+"Aktivieren Sie dieses Kontrollkästchen, um das eingegebene Passwort\n"
+"sichtbar zu machen."
 
 #: src/sli.ui:1172
 msgid "Choose installation mode"
@@ -326,7 +327,7 @@ msgstr "Installationsmodus wählen"
 
 #: src/sli.ui:1197
 msgid "core installation"
-msgstr "Grundinstallation"
+msgstr "Basisinstallation (Core)"
 
 #: src/sli.ui:1201
 msgid ""
@@ -337,15 +338,15 @@ msgid ""
 "installation for any specific purpose, such as a web server.\n"
 "file server etc. "
 msgstr ""
-"Grundinstallation:\n"
-"Enthält nur das Minimum an Paketen für ein Kommandozeilensystem\n"
-"ohne eine grafische Umgebung. Ideal für erfahrene Nutzer, die ihre\n"
-"Installation für spezielle Zwecke einrichten möchten wie z.B. einen\n"
-"Webserver, Dateiserver etc."
+"Basisinstallation (Core):\n"
+"Enthält nur die minimal erforderlichen Komponenten für ein Konsolensystem.\n"
+"Eine grafische Oberfläche ist nicht enthalten. Ideal für erfahrene\n"
+"Benutzer, die ihre Installation für einen bestimmten Zweck anpassen\n"
+"möchten, z. B. als Webserver, Dateiserver usw. "
 
 #: src/sli.ui:1219
 msgid "basic installation"
-msgstr "Basis-Desktop-Installation"
+msgstr "Grundinstallation (Basic)"
 
 #: src/sli.ui:1223
 msgid ""
@@ -356,16 +357,15 @@ msgid ""
 "would like to install a lightweight system and add their own\n"
 "choice of applications."
 msgstr ""
-"Basis-Desktop-Installation:\n"
-"Installiert nur eine einfache grafische Oberfläche mit sehr wenigen\n"
-"zusätzlichen Anwendungen, wie z.B. einen Webbrowser und die\n"
-"Paketverwaltung gslapt. Ideal für fortgeschrittene Nutzer, die ein\n"
-"leichtgewichtiges grafisches System und nachträglich die\n"
-"Anwendungen ihrer Wahl installieren möchten."
+"Grundinstallation (Basic):\n"
+"Installiert nur eine grundlegende Desktop-Umgebung mit sehr wenigen\n"
+"zusätzlichen Anwendungen, wie einem Webbrowser und der Paketverwaltung\n"
+"gslapt. Ideal für fortgeschrittene Benutzer, die ein schlankes System\n"
+"installieren und ihre eigenen Anwendungen hinzufügen möchten."
 
 #: src/sli.ui:1241
 msgid "full installation"
-msgstr "Volle Installation"
+msgstr "Vollständige Installation"
 
 #: src/sli.ui:1245
 msgid ""
@@ -375,11 +375,11 @@ msgid ""
 "and a complete selection of matching applications,\n"
 "always following the \\\"one application per task\\ rationale. "
 msgstr ""
-"Volle Installation:\n"
-"Installiert alles, was auf Installationsmedium enthalten ist. Das ist\n"
-"eine komplette grafische Desktop-Umgebung\n"
-"und eine komplette Auswahl passender Anwendungen,\n"
-"immer dem Konzept \"eine Anwendung pro Aufgabe\" folgend."
+"Vollständige Installation:\n"
+"Alles, was im ISO-Abbild enthalten ist, wird installiert. Dies umfasst \n"
+"eine komplette Desktop-Umgebung\n"
+"und eine vollständige Auswahl passender Anwendungen,\n"
+"stets nach dem Prinzip \\\"eine Anwendung pro Aufgabe\\\". "
 
 #: src/sli.ui:1321
 msgid "About"
@@ -387,39 +387,39 @@ msgstr "Über"
 
 #: src/sli.ui:2008
 msgid "translator-credits"
-msgstr ""
+msgstr "translator-credits"
 
 #: src/sli.ui:2034
 msgid "Date and time settings"
-msgstr ""
+msgstr "Datums- und Uhrzeiteinstellungen"
 
 #: src/sli.ui:2103
 msgid "Keep clock synchronized with internet servers"
-msgstr ""
+msgstr "Uhr mit Internetservern synchron halten"
 
 #: src/sli.ui:2129
 msgid "Synchronize now"
-msgstr ""
+msgstr "Jetzt synchronisieren"
 
 #: src/sli.ui:2157
 msgid "Time Zone:"
-msgstr ""
+msgstr "Zeitzone:"
 
 #: src/sli.ui:2190
 msgid "Select time zone..."
-msgstr ""
+msgstr "Zeitzone auswählen..."
 
 #: src/sli.ui:2212
 msgid "Hardware clock is set to Coordinated Universal Time (UTC)"
-msgstr ""
+msgstr "Hardware-Uhr ist auf koordinierte Weltzeit (UTC) eingestellt"
 
 #: src/sli.ui:2340
 msgid "Time:"
-msgstr ""
+msgstr "Uhrzeit:"
 
 #: src/sli.ui:2351
 msgid "Date:"
-msgstr ""
+msgstr "Datum:"
 
 #: src/sli.ui:2385
 msgid ""
@@ -427,16 +427,16 @@ msgid ""
 "boot. \n"
 "Choose (e)Lilo instead. Please verify and correct."
 msgstr ""
-"GRUB kann nicht auf einem XFS-Dateisystem installiert werden. Das System "
-"wird nicht booten.\n"
-"Stattdessen (e)LiLo wählen. Bitte um Prüfung und Korrektur."
+"Der Bootloader Grub kann nicht auf einem xfs-Dateisystem installiert werden. "
+"Das System wird nicht starten. \n"
+"Wählen Sie stattdessen (e)Lilo. Bitte überprüfen und korrigieren."
 
 #: src/sli.ui:2427
 msgid ""
 "Cannot install both (e)Lilo and Grub boot loaders. Please verify and correct."
 msgstr ""
-"Beide Urlader, (e)LiLo und GRUB, können nicht installiert werden.\n"
-"Bitte um Prüfung und Korrektur."
+"Es können nicht beide Bootloader ((e)Lilo und Grub) gleichzeitig installiert "
+"werden. Bitte überprüfen und korrigieren."
 
 #: src/sli.ui:2464 src/sli.ui:2512
 msgid "sli"
@@ -444,7 +444,7 @@ msgstr "sli"
 
 #: src/sli.ui:2474
 msgid "Error encountered."
-msgstr "Fehler aufgetreten."
+msgstr "Ein Fehler ist aufgetreten."
 
 #: src/sli.ui:2521
 msgid "Installation completed."
@@ -453,14 +453,14 @@ msgstr "Installation abgeschlossen."
 #: src/sli.ui:2566
 msgid "Your two root password entries do not match. Please verify and correct."
 msgstr ""
-"Die beiden Root-Passwörter stimmen nicht miteinander überein.\n"
-"Bitte um Prüfung und Korrektur."
+"Die beiden eingegebenen Root-Passwörter stimmen nicht überein. Bitte "
+"überprüfen und korrigieren."
 
 #: src/sli.ui:2610
 msgid "Your two user password entries do not match. Please verify and correct."
 msgstr ""
-"Die beiden Benutzerpasswörter stimmen nicht miteinander überein.\n"
-"Bitte um Prüfung und Korrektur."
+"Die beiden eingegebenen Benutzerpasswörter stimmen nicht überein. Bitte "
+"überprüfen und korrigieren."
 
 #: src/sli.ui:2654
 msgid ""
@@ -470,59 +470,59 @@ msgid ""
 "\n"
 "Please verify and correct.\n"
 msgstr ""
-"Die Felder Root-Passwort, Benutzername und Benutzerpasswort\n"
+"Die Felder für Root-Passwort, Benutzername und Benutzerpasswort \n"
 "dürfen nicht leer sein.\n"
-"Root- und Benutzerpasswort sollten aus mindestens 5 Zeichen bestehen.\n"
+"Root-Passwort und Benutzerpasswort müssen mindestens 5 Zeichen lang sein.\n"
 "\n"
-"Bitte um Prüfung und Korrektur.\n"
+"Bitte überprüfen und korrigieren.\n"
 
 #: src/sli.ui:2696
 msgid "Keyboard settings"
-msgstr ""
+msgstr "Tastatureinstellungen"
 
 #: src/sli.ui:2775
 msgid "Please select your preferred keyboard type and map."
-msgstr ""
+msgstr "Bitte wählen Sie Ihren bevorzugten Tastaturtyp und Ihre Tastaturbelegung."
 
 #: src/sli.ui:2813
 msgid "keyboard type"
-msgstr ""
+msgstr "Tastaturtyp"
 
 #: src/sli.ui:2849
 msgid "keyboard map"
-msgstr ""
+msgstr "Tastaturbelegung"
 
 #: src/sli.ui:2885
 msgid "System language"
-msgstr ""
+msgstr "Systemsprache"
 
 #: src/sli.ui:2965
 msgid "Please select a default system locale."
-msgstr ""
+msgstr "Bitte wählen Sie ein Standard-Systemgebietsschema (Locale)."
 
 #: src/sli.ui:3014
 msgid "Locale"
-msgstr ""
+msgstr "Gebietsschema (Locale)"
 
 #: src/sli.ui:3042
 msgid "Select time zone"
-msgstr ""
+msgstr "Zeitzone auswählen"
 
 #: src/sli.ui:3108
 msgid "Please select your time zone:"
-msgstr ""
+msgstr "Bitte wählen Sie Ihre Zeitzone:"
 
 #: src/sli.ui:3147
 msgid "General area"
-msgstr ""
+msgstr "Allgemeine Region"
 
 #: src/sli.ui:3183
 msgid "Location"
-msgstr ""
+msgstr "Standort"
 
 #: src/sli.ui:3223
 msgid "Error: system is not live."
-msgstr "Fehler: System ist nicht live."
+msgstr "Fehler: Das System läuft nicht im Live-Modus."
 
 #: src/sli.desktop.in.h:1 src/sli-kde.desktop.in.h:1
 msgid "Slackel-Live Installation"

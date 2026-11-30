@@ -1,28 +1,21 @@
-# SOME DESCRIPTIVE TITLE.
+# Russian translation for Slackel Live Installer (SLI).
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-# Translators:
-# Dimitris Tzemos <dijemos@gmail.com>, 2019
-# Irina Fedulova <istartlin@gmail.com>, 2020
-# Serg Bormant <bormant@mail.ru>, 2019
+#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: slackel-live-installer\n"
+"Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-04-21 20:49+0300\n"
-"PO-Revision-Date: 2025-04-21 20:54+0300\n"
+"PO-Revision-Date: 2026-11-30 17:48+0200\n"
 "Last-Translator: Dimitris Tzemos <dijemos@gmail.com>\n"
-"Language-Team: Russian (http://www.transifex.com/djemos/slackel-live-"
-"installer/language/ru/)\n"
+"Language-Team: Russian <ru@li.org>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || "
-"(n%100>=11 && n%100<=14)? 2 : 3);\n"
-"X-Generator: Poedit 3.5\n"
 
 #: src/sli.ui:78
 msgid "azerty"
@@ -30,7 +23,7 @@ msgstr "azerty"
 
 #: src/sli.ui:81
 msgid "dvorak"
-msgstr "Дворак"
+msgstr "dvorak"
 
 #: src/sli.ui:84
 msgid "olpc"
@@ -78,7 +71,7 @@ msgstr "vfat"
 
 #: src/sli.ui:177
 msgid "Slackel Installation"
-msgstr "Установщик Slackel"
+msgstr "Установка Slackel"
 
 #: src/sli.ui:198
 msgid "_File"
@@ -90,11 +83,11 @@ msgstr "_Справка"
 
 #: src/sli.ui:252
 msgid "_Slackel Startup Guide"
-msgstr "Руководство Slackel Startup"
+msgstr "_Руководство по запуску Slackel"
 
 #: src/sli.ui:260
 msgid "S_tartup_Guide"
-msgstr "Startup_Guide"
+msgstr "Р_уководство_по_запуску"
 
 #: src/sli.ui:345
 msgid "Partitions"
@@ -114,43 +107,45 @@ msgid ""
 "if not performed cautiously. It is therefore highly advisable\n"
 "to backup important data before starting this procedure."
 msgstr ""
-"Внимание!\n"
+"Важно!\n"
 "\n"
-"Для установки Slackel требуются как минимум раздел\n"
-"подкачки (swap) и раздел Linux для корневого каталога.\n"
+"Для работы Slackel требуется как минимум один раздел подкачки (swap)\n"
+"и один раздел Linux для размещения основного дерева каталогов.\n"
 "\n"
-"Если у вас такие разделы ещё не подготовлены, создать\n"
-"их сейчас возможно щёлкнув по кнопке 'Разделы'. Помните,\n"
-"что разметка диска -- это деликатная операция, способная\n"
-"в случае неправильных действий привести к потере данных.\n"
-"Поэтому настоятельно рекомендуем предварительно\n"
-"сделать резервные копии важных данных."
+"Если у вас еще нет этих необходимых разделов,\n"
+"нажмите кнопку «Разделы» прямо сейчас,\n"
+"чтобы создать их. Помните, что разметка диска —\n"
+"ответственная операция, которая при неосторожном выполнении\n"
+"может привести к потере данных. Поэтому настоятельно рекомендуется\n"
+"сделать резервную копию важных данных перед началом этой процедуры."
 
 #: src/sli.ui:388
 msgid ""
 "<i>Warning: copy / installation wipes everything on the selected location.</"
 "i>"
-msgstr "<i>Внимание: копирование/установка удалят текущее содержимое.</i>"
+msgstr ""
+"<i>Предупреждение: копирование / установка удалит все данные в выбранном "
+"расположении.</i>"
 
 #: src/sli.ui:413
 msgid "Copy location:"
-msgstr "Копировать в:"
+msgstr "Место копирования:"
 
 #: src/sli.ui:452
 msgid "click here if you want to copy system to usb"
-msgstr "щёлкните здесь, чтобы скопировать систему на флешку"
+msgstr "нажмите здесь, чтобы скопировать систему на USB-накопитель"
 
 #: src/sli.ui:475
 msgid "Copy live system to usb"
-msgstr "Скопировать 'живую' систему на USB"
+msgstr "Копировать Live-систему на USB"
 
 #: src/sli.ui:501 src/sli.ui:514
 msgid "Choose the filesystem type to format usb."
-msgstr "Файловая система для форматирования USB."
+msgstr "Выберите тип файловой системы для форматирования USB-накопителя."
 
 #: src/sli.ui:502 src/sli.ui:631
 msgid "Filesystem Type:"
-msgstr "Файловая система:"
+msgstr "Тип файловой системы:"
 
 #: src/sli.ui:571
 msgid "Install (e)LiLo"
@@ -158,27 +153,27 @@ msgstr "Установить (e)LiLo"
 
 #: src/sli.ui:575
 msgid "check this if you want to install (e)Lilo boot loader"
-msgstr "отметьте для установки загрузчика (e)LiLo"
+msgstr "отметьте это, если хотите установить загрузчик (e)Lilo"
 
 #: src/sli.ui:589 src/sli.ui:622
 msgid "choose the Linux partition to hold the main directory tree."
-msgstr "выберите раздел Linux для корневого каталога."
+msgstr "выберите раздел Linux для размещения основного дерева каталогов."
 
 #: src/sli.ui:605
 msgid "Install Grub"
-msgstr "Установить GRUB"
+msgstr "Установить Grub"
 
 #: src/sli.ui:609
 msgid "check this if you want to install Grub boot loader"
-msgstr "отметьте для установки загрузчика GRUB"
+msgstr "отметьте это, если хотите установить загрузчик Grub"
 
 #: src/sli.ui:623
 msgid "Install location:"
-msgstr "Установить в:"
+msgstr "Место установки:"
 
 #: src/sli.ui:630 src/sli.ui:642
 msgid "Choose the filesystem type to format partition(s)."
-msgstr "Файловая система для форматирования разделов."
+msgstr "Выберите тип файловой системы для форматирования раздела(ов)."
 
 #: src/sli.ui:663 src/sli.ui:676
 msgid ""
@@ -186,34 +181,37 @@ msgid ""
 "here.\n"
 "Otherwise leave it empty."
 msgstr ""
-"Выберите отдельный раздел для домашних каталогов.\n"
-"Либо оставьте поле пустым."
+"Если вы хотите использовать раздел home на другом диске, выберите его здесь.\n"
+"В противном случае оставьте поле пустым."
 
 #: src/sli.ui:665
 msgid "Home location:"
-msgstr "Раздел домашних каталогов:"
+msgstr "Расположение Home:"
 
 #: src/sli.ui:695
 msgid "Format Ηome"
-msgstr "Форматировать домашний раздел"
+msgstr "Форматировать Home"
 
 #: src/sli.ui:699
 msgid "check this if you want to format /home partition"
-msgstr "отметьте для форматирования раздела /home"
+msgstr "отметьте это, если хотите отформатировать раздел /home"
 
 #: src/sli.ui:720
 msgid ""
 "click here if you want to install system to internal or external ssd disk or "
 "a USB stick "
-msgstr "щёлкните для установки системы на жёсткий диск"
+msgstr ""
+"нажмите здесь, чтобы установить систему на внутренний или внешний SSD-диск "
+"либо USB-флешку "
 
 #: src/sli.ui:742
 msgid "Install live system"
-msgstr "Установить 'живую' систему"
+msgstr "Установить Live-систему"
 
 #: src/sli.ui:806
 msgid "Actions needed before proceeding with system installation.\n"
-msgstr "Прежде чем приступить к установке системы.\n"
+msgstr ""
+"Действия, необходимые перед продолжением установки системы.\n"
 
 #: src/sli.ui:832
 msgid "System clock"
@@ -229,15 +227,15 @@ msgstr "Язык"
 
 #: src/sli.ui:899
 msgid "Select a default system locale."
-msgstr "Выберите системную локаль."
+msgstr "Выберите системную локаль по умолчанию."
 
 #: src/sli.ui:923
 msgid "keyboard"
-msgstr "Клавиатура"
+msgstr "клавиатура"
 
 #: src/sli.ui:927
 msgid "Select your preferred keyboard type."
-msgstr "Выберите тип клавиатуры."
+msgstr "Выберите предпочитаемый тип клавиатуры."
 
 #: src/sli.ui:963
 msgid ""
@@ -245,9 +243,8 @@ msgid ""
 "your\n"
 "login name."
 msgstr ""
-"Задайте пароль для root, \n"
-"имя пользователя и пароль для него."
-
+"Задайте пароль root, укажите имя пользователя и выберите пароль для вашего\n"
+"имени пользователя."
 #: src/sli.ui:997
 msgid "root password"
 msgstr "пароль root"
@@ -265,8 +262,9 @@ msgid ""
 "Here you must define your login name which should only include\n"
 "alphanumerical characters with no space or upper case letters."
 msgstr ""
-"Здесь необходимо задать имя пользователя только из \n"
-"строчных латинских букв, цифр и без пробелов."
+"Здесь необходимо указать имя для входа в систему, которое должно содержать "
+"только\n"
+"буквенно-цифровые символы без пробелов и заглавных букв."
 
 #: src/sli.ui:1043
 msgid ""
@@ -275,9 +273,10 @@ msgid ""
 "of upper and lower case letters, numbers, and even symbols\n"
 "(such as the @, !, and &)"
 msgstr ""
-"Выберите пароль для пользователя. Пароль должен\n"
-"содержать строчные и заглавные буквы, цифры и\n"
-"символы (например, @, !, &)."
+"Выберите пароль или кодовую фразу для вашего\n"
+"имени пользователя. Ваш пароль или кодовая фраза должны включать сочетание\n"
+"заглавных и строчных букв, цифр, а также символов\n"
+"(таких как @, ! и &)"
 
 #: src/sli.ui:1063
 msgid ""
@@ -287,37 +286,39 @@ msgid ""
 "passphrase should include a mix of upper and lower case\n"
 "letters, numbers, and even symbols (such as the @, !, and &)"
 msgstr ""
-"В системах Linux суперпользователь root является\n"
-"специальной учетной записью, используемой для\n"
-"администрирования системы. Здесь нужно задать\n"
-"пароль. Пароль должен содержать строчные и\n"
-"заглавные буквы, цифры и символы (например, @, !, &)."
+"В системах Linux суперпользователь (root) — это специальная учетная запись,\n"
+"используемая для администрирования системы. Здесь необходимо задать\n"
+"его пароль или кодовую фразу. Помните, что этот пароль или\n"
+"кодовая фраза должны содержать сочетание заглавных и строчных\n"
+"букв, цифр и символов (таких как @, ! и &)"
 
 #: src/sli.ui:1082
 msgid ""
 "Here you must retype the superuser (root) password as a\n"
 "confirmation of your choice."
 msgstr ""
-"Здесь нужно повторить пароль суперпользователя (root)\n"
-"для исключения опечаток при наборе."
+"Введите пароль суперпользователя (root) еще раз для\n"
+"подтверждения вашего выбора."
 
 #: src/sli.ui:1098
 msgid ""
 "Here you must retype your password as\n"
 "a confirmation of your choice."
 msgstr ""
-"Здесь нужно повторить пароль пользователя\n"
-"для исключения опечаток при наборе."
+"Введите ваш пароль еще раз для\n"
+"подтверждения вашего выбора."
 
 #: src/sli.ui:1114 src/sli.ui:1130
 msgid "visible"
-msgstr "показать"
+msgstr "показывать"
 
 #: src/sli.ui:1118 src/sli.ui:1134
 msgid ""
 "Check this box if you want to be able to see the password\n"
 "you are typing."
-msgstr "Отметьте, если хотите видеть введённые пароли."
+msgstr ""
+"Установите этот флажок, чтобы видеть вводимый\n"
+"пароль."
 
 #: src/sli.ui:1172
 msgid "Choose installation mode"
@@ -325,7 +326,7 @@ msgstr "Выберите режим установки"
 
 #: src/sli.ui:1197
 msgid "core installation"
-msgstr "урезанная установка"
+msgstr "минимальная установка (core)"
 
 #: src/sli.ui:1201
 msgid ""
@@ -336,16 +337,17 @@ msgid ""
 "installation for any specific purpose, such as a web server.\n"
 "file server etc. "
 msgstr ""
-"Урезанная установка:\n"
-"Устанавливается только минимально необходимое для\n"
-"консольной системы. Графическое окружение отсутствует.\n"
-"Подойдёт опытным пользователям, настраивающим\n"
-"систему для конкретных целей, например, в качестве\n"
-"вебсервера, файлового сервера и т.п."
+"Минимальная установка (Core):\n"
+"Включены только самые необходимые компоненты для запуска консольной "
+"системы.\n"
+"Графическая среда не предоставляется. Это идеальный вариант,\n"
+"если вы опытный пользователь и хотите настроить систему\n"
+"для конкретных задач, таких как веб-сервер,\n"
+"файловый сервер и т. д. "
 
 #: src/sli.ui:1219
 msgid "basic installation"
-msgstr "базовая установка"
+msgstr "базовая установка (basic)"
 
 #: src/sli.ui:1223
 msgid ""
@@ -356,16 +358,16 @@ msgid ""
 "would like to install a lightweight system and add their own\n"
 "choice of applications."
 msgstr ""
-"Базовая установка:\n"
-"Устанавливается базовое окружение рабочего стола и\n"
-"несколько приложений, таких как браузер и пакетный \n"
-"менеджер gslapt. Подойдет продвинутым пользователям,\n"
-"желающим установить облегчённую систему и добавить\n"
-"приложения по своему выбору."
+"Базовая установка (Basic):\n"
+"Устанавливается только базовое окружение рабочего стола с минимумом\n"
+"дополнительных приложений, таких как веб-браузер и\n"
+"менеджер пакетов gslapt. Идеально подходит для опытных пользователей,\n"
+"желающих установить легкую систему и добавить собственный\n"
+"набор приложений."
 
 #: src/sli.ui:1241
 msgid "full installation"
-msgstr "полная установка"
+msgstr "полная установка (full)"
 
 #: src/sli.ui:1245
 msgid ""
@@ -375,10 +377,11 @@ msgid ""
 "and a complete selection of matching applications,\n"
 "always following the \\\"one application per task\\ rationale. "
 msgstr ""
-"Полная установка:\n"
-"Устанавливается всё, что есть в ISO. Сюда входят полное\n"
-"окружение рабочего стола и полный набор приложений,\n"
-"следующих принципу 'одно приложение на задачу'."
+"Полная установка (Full):\n"
+"Устанавливается всё, что включено в ISO-образ. Сюда входит \n"
+"полноценное окружение рабочего стола\n"
+"и полный набор соответствующих приложений,\n"
+"согласно принципу \\\"одно приложение для одной задачи\\\". "
 
 #: src/sli.ui:1321
 msgid "About"
@@ -386,7 +389,7 @@ msgstr "О программе"
 
 #: src/sli.ui:2008
 msgid "translator-credits"
-msgstr "Serg Bormant"
+msgstr "translator-credits"
 
 #: src/sli.ui:2034
 msgid "Date and time settings"
@@ -394,7 +397,7 @@ msgstr "Настройки даты и времени"
 
 #: src/sli.ui:2103
 msgid "Keep clock synchronized with internet servers"
-msgstr "Синхронизировать время с временем интернета"
+msgstr "Синхронизировать часы с серверами в Интернете"
 
 #: src/sli.ui:2129
 msgid "Synchronize now"
@@ -410,7 +413,7 @@ msgstr "Выбрать часовой пояс..."
 
 #: src/sli.ui:2212
 msgid "Hardware clock is set to Coordinated Universal Time (UTC)"
-msgstr "Часы компьютера настроены на Всемирное координированное время (UTC)"
+msgstr "Аппаратные часы настроены на всемирное координированное время (UTC)"
 
 #: src/sli.ui:2340
 msgid "Time:"
@@ -426,14 +429,16 @@ msgid ""
 "boot. \n"
 "Choose (e)Lilo instead. Please verify and correct."
 msgstr ""
-"Невозможно установить загрузчик GRUB на xfs. Система не загрузится.\n"
-"Выберите (e)LiLo. Проверьте и исправьте."
+"Невозможно установить загрузчик Grub на файловую систему xfs. Система не "
+"загрузится. \n"
+"Выберите вместо него (e)Lilo. Пожалуйста, проверьте и исправьте."
 
 #: src/sli.ui:2427
 msgid ""
 "Cannot install both (e)Lilo and Grub boot loaders. Please verify and correct."
 msgstr ""
-"Невозможно установить (e)LiLo и GRUB одновременно. Проверьте и исправьте."
+"Невозможно установить оба загрузчика ((e)Lilo и Grub) одновременно. "
+"Пожалуйста, проверьте и исправьте."
 
 #: src/sli.ui:2464 src/sli.ui:2512
 msgid "sli"
@@ -449,11 +454,14 @@ msgstr "Установка завершена."
 
 #: src/sli.ui:2566
 msgid "Your two root password entries do not match. Please verify and correct."
-msgstr "Пароли root не совпадают. Проверьте и исправьте."
+msgstr ""
+"Введенные пароли root не совпадают. Пожалуйста, проверьте и исправьте."
 
 #: src/sli.ui:2610
 msgid "Your two user password entries do not match. Please verify and correct."
-msgstr "Пароли пользователя не совпадают. Проверьте и исправьте."
+msgstr ""
+"Введенные пароли пользователя не совпадают. Пожалуйста, проверьте и "
+"исправьте."
 
 #: src/sli.ui:2654
 msgid ""
@@ -463,19 +471,19 @@ msgid ""
 "\n"
 "Please verify and correct.\n"
 msgstr ""
-"Поля пароль root, имя пользователя и пароль пользователя\n"
+"Поля пароля root, имени пользователя и пароля пользователя \n"
 "не могут быть пустыми.\n"
-"Пароли root и пользователя не могут быть короче 5 символов.\n"
+"Пароль root и пароль пользователя должны содержать не менее 5 символов.\n"
 "\n"
-"Поверьте и исправьте.\n"
+"Пожалуйста, проверьте и исправьте.\n"
 
 #: src/sli.ui:2696
 msgid "Keyboard settings"
-msgstr "тип клавиатуры"
+msgstr "Параметры клавиатуры"
 
 #: src/sli.ui:2775
 msgid "Please select your preferred keyboard type and map."
-msgstr "Выберите тип и раскладку клавиатуры."
+msgstr "Пожалуйста, выберите предпочитаемый тип и раскладку клавиатуры."
 
 #: src/sli.ui:2813
 msgid "keyboard type"
@@ -487,11 +495,11 @@ msgstr "раскладка клавиатуры"
 
 #: src/sli.ui:2885
 msgid "System language"
-msgstr "Язык"
+msgstr "Язык системы"
 
 #: src/sli.ui:2965
 msgid "Please select a default system locale."
-msgstr "Выберите системную локаль по умолчанию."
+msgstr "Пожалуйста, выберите системную локаль по умолчанию."
 
 #: src/sli.ui:3014
 msgid "Locale"
@@ -499,7 +507,7 @@ msgstr "Локаль"
 
 #: src/sli.ui:3042
 msgid "Select time zone"
-msgstr "Выбрать часовой пояс"
+msgstr "Выбор часового пояса"
 
 #: src/sli.ui:3108
 msgid "Please select your time zone:"
@@ -507,7 +515,7 @@ msgstr "Пожалуйста, выберите ваш часовой пояс:"
 
 #: src/sli.ui:3147
 msgid "General area"
-msgstr "Общая зона"
+msgstr "Регион"
 
 #: src/sli.ui:3183
 msgid "Location"
@@ -515,11 +523,8 @@ msgstr "Местоположение"
 
 #: src/sli.ui:3223
 msgid "Error: system is not live."
-msgstr "Ошибка: система не 'живая'."
+msgstr "Ошибка: система запущена не в Live-режиме."
 
 #: src/sli.desktop.in.h:1 src/sli-kde.desktop.in.h:1
 msgid "Slackel-Live Installation"
-msgstr "Установщик Slackel-Live"
-
-#~ msgid " Read the StartUp Guide to help you installing Slackel."
-#~ msgstr "Прочтите Руководство Slackel Startup, чтобы установить Slackel."
+msgstr "Установка Slackel-Live"

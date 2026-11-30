@@ -1,6 +1,6 @@
 /*
 sli.c (Slackel-Live installer) from Slackel <http://www.slackel.gr>
-Copyright (C) 2014-2025 Dimitris Tzemos <dijemos@gmail.com>
+Copyright (C) 2014-2026 Dimitris Tzemos <dijemos@gmail.com>
 This program is free software: you can redistribute it and/or modify it under the terms 
 of the GNU General Public License as published by the Free Software Foundation, 
 either version 2 of the License, or (at your option) any later version.
@@ -145,15 +145,15 @@ void setutc(int utc) {
 }	
 
 void setkeymap(gchar *keymap) {
-	FILE *fp;
-	fp = fopen("set_keymap.sh", "w+");
-	fprintf(fp,"#/bin/bash\n");
-	fprintf(fp,"#\n");
-	fprintf(fp,"/usr/sbin/keyboardsetup -k ");
-	fprintf(fp,keymap);
-	fprintf(fp,"\n");
-	fclose(fp);
-}	
+    FILE *fp = fopen("set_keymap.sh", "w+");
+    if (fp == NULL) {
+        return;
+    }
+    fprintf(fp, "#!/bin/bash\n");
+    fprintf(fp, "#\n");
+    fprintf(fp, "/usr/sbin/keyboardsetup -k %s\n", keymap);
+    fclose(fp);
+}
 
 void set_locale(gchar *locale) {
 	FILE *fp;
@@ -432,28 +432,25 @@ void on_button_sync_now_clicked(GtkWidget *widget, gpointer user_data) {
 }
 
 void on_keyboard_button_ok_clicked(GtkWidget *widget, gpointer user_data) {
-	 
-	gchar *keymap;
-	GtkWidget *label;
-	GtkTreeIter iter;
-	GtkTreeView *treeview;
-	GtkListStore *list;
-	GtkTreeModel *model;
-	
-	treeview = (GtkTreeView *) gtk_builder_get_object(widgetstree, "keymaplist");
-	model = gtk_tree_view_get_model(treeview);
-	list = GTK_LIST_STORE(model);
-	GtkTreeSelection *selection;
-	selection = gtk_tree_view_get_selection(treeview);
+    gchar *keymap = NULL;
+    GtkWidget *label;
+    GtkTreeIter iter;
+    GtkTreeView *treeview;
+    GtkTreeModel *model;
+    GtkTreeSelection *selection;
 
-   if (gtk_tree_selection_get_selected(GTK_TREE_SELECTION(selection), &model, &iter)) {
-	  gtk_tree_model_get (model, &iter, 0, &keymap, -1);
-	  label = (GtkWidget *) gtk_builder_get_object(widgetstree, "label21"); 
-	  gtk_label_set_text(GTK_LABEL(label),keymap);
-	  setkeymap(keymap);
-	  system("sh set_keymap.sh");
-	  system("rm set_keymap.sh");
-	  }
+    treeview = GTK_TREE_VIEW(gtk_builder_get_object(widgetstree, "keymaplist"));
+    selection = gtk_tree_view_get_selection(treeview);
+
+    if (gtk_tree_selection_get_selected(selection, &model, &iter)) {
+        gtk_tree_model_get(model, &iter, 0, &keymap, -1);
+        label = GTK_WIDGET(gtk_builder_get_object(widgetstree, "label21"));
+        gtk_label_set_text(GTK_LABEL(label), keymap);
+        setkeymap(keymap);
+        g_free(keymap);
+        system("sh set_keymap.sh");
+        system("rm -f set_keymap.sh");
+    }
 }
 
 char* concat(const char *s1, const char *s2)
@@ -487,26 +484,29 @@ char *lines[5] = {"#!/bin/sh\n#\n", "ls  /usr/share/zoneinfo/",
 fclose(f);
 }
 
-char * create_keymaplist(char *name, char *keymaplist)
+void create_keymaplist(char *name, char *keymaplist)
 {
-FILE *f = fopen(name, "w");
-if (f == NULL)
-{
-    printf("Error opening file!\n");
-    exit(1);
+    FILE *f = fopen(name, "w");
+    if (f == NULL) {
+        printf("Error opening file!\n");
+        exit(1);
+    }
+
+    char *lines[5] = {
+        "#!/bin/sh\n#\n",
+        "ls /usr/share/kbd/keymaps/i386/",
+        keymaplist,
+        "/ | sed 's/\\.map\\.gz$//' > keymaplist\n",
+        "cat keymaplist\n"
+    };
+
+    for (int i = 0; i < 5; i++) {
+        fprintf(f, "%s", lines[i]);
+    }
+
+    fclose(f);
 }
 
- int i;
-char *lines[5] = {"#!/bin/sh\n#\n", "ls  /usr/share/kbd/keymaps/i386/",
-					keymaplist,"/ | sed 's/.map.gz//' > keymaplist\n",
-					"cat keymaplist\n"
-					};
-  for (i=0 ; i<5; i++) {
-			fprintf(f, "%s", lines[i]);
-		}
-
-fclose(f);
-}
 
 void system_locale(gchar *name)
 {
@@ -547,22 +547,21 @@ void get_system_locale(gchar *dest)
 }
 
 void get_keymap(gchar *dest)
-{ 
-	gchar *output,*kmap,**lines;
-	gint status, i,count;
-	count=0;
-	memset(dest, '\0', sizeof(dest));
-	g_spawn_command_line_sync("sh get_current_keymap.sh kmap", &output, NULL, &status, NULL);
-	if (status == 0) {
-		lines = g_strsplit(output, "\n", 0);
-		for (i=0; lines[i] != NULL && strlen(lines[i])>0; i++) {
-			strcpy(dest,lines[0]);
-	}
-	count=i;
-	g_strfreev(lines);
- }
-	g_free(output); 
+{
+    gchar *output = NULL, **lines;
+    gint status = -1;
+
+    dest[0] = '\0';
+    if (g_spawn_command_line_sync("sh get_current_keymap.sh kmap", &output, NULL, &status, NULL) && status == 0) {
+        lines = g_strsplit(output, "\n", 0);
+        if (lines != NULL && lines[0] != NULL && strlen(lines[0]) > 0) {
+            g_strlcpy(dest, lines[0], 30);
+        }
+        g_strfreev(lines);
+    }
+    g_free(output);
 }
+
 
 void get_keybtype(gchar *dest)
 { 
@@ -695,98 +694,88 @@ int is_registered_keymap(char *keymap) {
 	return found;
 }
 	
-void on_keybtypelist_cursor_changed(GtkTreeView       *treeview, 
-                                GtkTreePath       *path, 
-                                GtkTreeViewColumn *column,
-                                gpointer userdata) {										
+void on_keybtypelist_cursor_changed(GtkTreeView *treeview, gpointer user_data) {
+    GtkTreeView *keymaplistwidget;
+    GtkListStore *keymapliststore;
+    GtkTreeSelection *selection;
+    GtkTreeModel *model;
+    GtkTreeIter iter;
+    GtkTreePath *path;
+    GtkTreeViewColumn *column;
+    gchar currentkeymap[30];
+    gchar **lines, *output = NULL;
+    gchar *selected_type = NULL;
+    gint i, status = -1;
+    gboolean valid;
+    gint row_count = 0;
 
-	GtkTreeView *listwidget;
-	GtkTreeView *keybtypelistwidget, *keymaplistwidget;
-	GtkListStore *keybtypeliststore, *keymapliststore;
-	gchar *keymaplist,currentkeymap[30];
-	gchar **lines, *output,*locale;
-	gint i;
-	gint status;
-	GtkWidget *scrolledwindow2;
-    
-	gboolean valid;
-	gint row_count = 0;
-    
-	gchar *keymap;
-	GtkTreeIter iter;
-	GtkTreeSortable *sortable;
-	GtkSortType	order;
-	GtkTreeModel *model;
-	model = gtk_tree_view_get_model(treeview);
-	keymapliststore = GTK_LIST_STORE(model);
-	GtkTreeSelection *selection;
-	selection = gtk_tree_view_get_selection(treeview);
-	   
-   if (gtk_tree_selection_get_selected(GTK_TREE_SELECTION(selection), &model, &iter)) {
-		gtk_tree_model_get (model, &iter, 0, &keymap, -1);
-		create_keymaplist("sli-keymap_list-detection.sh", keymap);
-	   
-		scrolledwindow2 = (GtkWidget *) gtk_builder_get_object(widgetstree, "scrolledwindow2");    
-		keymaplistwidget = (GtkTreeView *) gtk_builder_get_object(widgetstree, "keymaplist");
-		keymapliststore = (GtkListStore *) gtk_tree_view_get_model(keymaplistwidget);
-	
-		/*sortable = GTK_TREE_SORTABLE(keymapliststore);
-		gtk_tree_sortable_set_sort_column_id(sortable, 0, GTK_SORT_ASCENDING);*/
-	
-		gtk_list_store_clear(keymapliststore) ;
-		
-		localecount = 0;
-		g_spawn_command_line_sync("sh sli-keymap_list-detection.sh locale", &output, NULL, &status, NULL);
-	 if (status == 0) {
-		lines = g_strsplit(output, "\n", 0);
-		for (i=0; lines[i] != NULL && strlen(lines[i])>0; i++) {
-			if (is_registered_keymap(lines[i])){
-				gtk_list_store_append(keymapliststore, &iter);
-				gtk_list_store_set(keymapliststore, &iter, 0, lines[i], -1);
-			}
-		}
-		localecount = i;
-		g_strfreev(lines);
-	    }
-		g_free(output);
-		system("rm sli-keymap_list-detection.sh");
-		system("rm keymaplist");  
-	    }
-	 
-	    //keymap focus
-	
-	    model = gtk_tree_view_get_model(keymaplistwidget); 
-      
-	    get_keymap(currentkeymap);
-     
-	    valid = gtk_tree_model_get_iter_first (model, &iter);
-	    path = gtk_tree_model_get_path (model, &iter);
-	    column=gtk_tree_view_get_column(keymaplistwidget , 0);
-	    gtk_tree_view_set_cursor (keymaplistwidget , path, column, FALSE);
-	    
-	    while (valid)
-	    {
-		gchar *keymap;
-		gtk_tree_model_get (model, &iter,
-                               0, &keymap,
-                               -1);
-				path = gtk_tree_model_get_path (model, &iter);
-				column=gtk_tree_view_get_column(keymaplistwidget , 0);
-           	if  (strncmp(currentkeymap,keymap,strlen(currentkeymap))==0) { 
-				path = gtk_tree_model_get_path (model, &iter);
-				column=gtk_tree_view_get_column(keymaplistwidget , 0);
-				gtk_tree_view_set_cursor (keymaplistwidget , path, column, FALSE);
-				if (row_count>5){
-				gtk_tree_view_scroll_to_cell(keymaplistwidget , path,  column, TRUE,0.5,0.5);
-				}
-			}
-			
-	    row_count ++;
-	    valid = gtk_tree_model_iter_next (model, &iter);
-	    }
-          
-	    system("rm currentkeymap");     
+    selection = gtk_tree_view_get_selection(treeview);
+    if (!gtk_tree_selection_get_selected(selection, &model, &iter)) {
+        return; /* Exit safely if no keyboard type is selected */
+    }
+
+    gtk_tree_model_get(model, &iter, 0, &selected_type, -1);
+    create_keymaplist("sli-keymap_list-detection.sh", selected_type);
+    g_free(selected_type);
+
+    keymaplistwidget = GTK_TREE_VIEW(gtk_builder_get_object(widgetstree, "keymaplist"));
+    keymapliststore = GTK_LIST_STORE(gtk_tree_view_get_model(keymaplistwidget));
+    gtk_list_store_clear(keymapliststore);
+
+    localecount = 0;
+    if (g_spawn_command_line_sync("sh sli-keymap_list-detection.sh locale", &output, NULL, &status, NULL) && status == 0) {
+        lines = g_strsplit(output, "\n", 0);
+        for (i = 0; lines[i] != NULL && strlen(lines[i]) > 0; i++) {
+            if (is_registered_keymap(lines[i])) {
+                gtk_list_store_append(keymapliststore, &iter);
+                gtk_list_store_set(keymapliststore, &iter, 0, lines[i], -1);
+            }
+        }
+        localecount = i;
+        g_strfreev(lines);
+    }
+    g_free(output);
+    unlink("sli-keymap_list-detection.sh");
+    unlink("keymaplist");
+
+    /* Focus current keymap in keymaplist */
+    model = gtk_tree_view_get_model(keymaplistwidget);
+    get_keymap(currentkeymap);
+
+    valid = gtk_tree_model_get_iter_first(model, &iter);
+    if (!valid) {
+        unlink("currentkeymap");
+        return; /* Exit safely if list is empty */
+    }
+
+    column = gtk_tree_view_get_column(keymaplistwidget, 0);
+    path = gtk_tree_model_get_path(model, &iter);
+    gtk_tree_view_set_cursor(keymaplistwidget, path, column, FALSE);
+    gtk_tree_path_free(path);
+
+    while (valid) {
+        gchar *keymap = NULL;
+        gtk_tree_model_get(model, &iter, 0, &keymap, -1);
+
+        if (keymap != NULL && g_strcmp0(currentkeymap, keymap) == 0) {
+            path = gtk_tree_model_get_path(model, &iter);
+            gtk_tree_view_set_cursor(keymaplistwidget, path, column, FALSE);
+            if (row_count > 5) {
+                gtk_tree_view_scroll_to_cell(keymaplistwidget, path, column, TRUE, 0.5, 0.5);
+            }
+            gtk_tree_path_free(path);
+            g_free(keymap);
+            break; /* Stop once exact match is found */
+        }
+
+        g_free(keymap);
+        row_count++;
+        valid = gtk_tree_model_iter_next(model, &iter);
+    }
+
+    unlink("currentkeymap");
 }
+
 
 void on_continentlist_cursor_changed(GtkTreeView       *treeview, 
                                 GtkTreePath       *path, 
@@ -820,7 +809,7 @@ void on_continentlist_cursor_changed(GtkTreeView       *treeview,
 		scrolledwindow4 = (GtkWidget *) gtk_builder_get_object(widgetstree, "scrolledwindow4");    
 		locationlistwidget = (GtkTreeView *) gtk_builder_get_object(widgetstree, "locationlist");
 		locationliststore = (GtkListStore *) gtk_tree_view_get_model(locationlistwidget);
-	    	model = gtk_tree_view_get_model(locationlistwidget);
+		model = gtk_tree_view_get_model(locationlistwidget);
 		/*sortable = GTK_TREE_SORTABLE(keymapliststore);
 		gtk_tree_sortable_set_sort_column_id(sortable, 0, GTK_SORT_ASCENDING);*/
 	
@@ -842,7 +831,7 @@ void on_continentlist_cursor_changed(GtkTreeView       *treeview,
 	}
 	 
 		//location focus
-        	get_current_zone(current_zone);
+		get_current_zone(current_zone);
 		/* label = (GtkWidget *) gtk_builder_get_object(widgetstree, "label25");
 		
 		if (strlen(gtk_label_get_text(GTK_LABEL(label)))==0){
@@ -1154,13 +1143,13 @@ void on_ntpcheckbutton_toggled (GtkWidget *widget, gpointer user_data) {
 		}
 }
 
-void on_location_clicked (GtkWidget *widget, gpointer user_data) {
+/*void on_location_clicked (GtkWidget *widget, gpointer user_data) {
 		GtkWidget *clockwindow,*calendar,*spinbutton_hrs,*spinbutton_min,*spinbutton_sec,*ntpcheckbutton,*utccheckbutton,*button_sync_now;
 		
 		guint day, month, year, hour, min, sec, ntp;
 		GtkWidget *label;
 		gchar timezonelabel_text[80];
-		gchar current_zone[2][30], **dummy;
+		gchar current_zone[2][30];
 		
 		get_current_zone(current_zone);
 		strcpy(timezonelabel_text,current_zone[0]);
@@ -1172,22 +1161,21 @@ void on_location_clicked (GtkWidget *widget, gpointer user_data) {
 		time_t current_time = time(NULL);
 		struct  tm tm = *localtime(&current_time);
 
-		//	printf("System Date is: %02d/%02d/%04d\n",tm.tm_mday, tm.tm_mon+1, tm.tm_year+1900);
-		//	printf("System Time is: %02d:%02d:%02d\n",tm.tm_hour, tm.tm_min, tm.tm_sec);
 		clockwindow = (GtkWidget *) gtk_builder_get_object(widgetstree, "clockwindow");
 		calendar = (GtkWidget *) gtk_builder_get_object(widgetstree, "calendar");
 		spinbutton_hrs = (GtkWidget *) gtk_builder_get_object(widgetstree, "spinbutton_hrs");
 		spinbutton_min = (GtkWidget *) gtk_builder_get_object(widgetstree, "spinbutton_min");
 		spinbutton_sec = (GtkWidget *) gtk_builder_get_object(widgetstree, "spinbutton_sec");
-		gtk_widget_show(clockwindow);
-		gtk_calendar_select_day (GTK_CALENDAR (calendar),tm.tm_mday);
+
 		gtk_calendar_select_month (GTK_CALENDAR (calendar),tm.tm_mon,tm.tm_year+1900);
-		//	printf("%d/%d/%d\n", month + 1, year, day);
+		gtk_calendar_select_day (GTK_CALENDAR (calendar),tm.tm_mday);
 		gtk_spin_button_set_value (GTK_SPIN_BUTTON(spinbutton_hrs),tm.tm_hour);
 		gtk_spin_button_set_value (GTK_SPIN_BUTTON(spinbutton_min),tm.tm_min);
 		gtk_spin_button_set_value (GTK_SPIN_BUTTON(spinbutton_sec),tm.tm_sec);
 		gtk_calendar_get_date (GTK_CALENDAR (calendar),&year, &month, &day);
-		//printf("day=%02d month=%02d year=%04d\n", day, month+1, year);
+
+		gtk_widget_show(clockwindow);
+
 		utccheckbutton = (GtkWidget *) gtk_builder_get_object(widgetstree, "utccheckbutton");
 		gtk_toggle_button_set_active (GTK_TOGGLE_BUTTON (utccheckbutton),utcstate());
 		
@@ -1197,7 +1185,52 @@ void on_location_clicked (GtkWidget *widget, gpointer user_data) {
 		gtk_widget_set_sensitive ((GtkWidget *) gtk_builder_get_object(widgetstree, "button_sync_now"), ! ntppresent());
 		gtk_toggle_button_set_active (GTK_TOGGLE_BUTTON (ntpcheckbutton), ntpstate());
 		on_ntpcheckbutton_toggled(ntpcheckbutton,user_data) ;
+}*/
+
+void on_location_clicked (GtkWidget *widget, gpointer user_data) {
+    GtkWidget *clockwindow, *calendar;
+    GtkWidget *spinbutton_hrs, *spinbutton_min, *spinbutton_sec;
+    GtkWidget *ntpcheckbutton, *utccheckbutton, *button_sync_now;
+    GtkWidget *label;
+    gchar timezonelabel_text[80];
+    gchar current_zone[2][30];
+
+    get_current_zone(current_zone);
+    g_snprintf(timezonelabel_text, sizeof(timezonelabel_text), "%s/%s", current_zone[0], current_zone[1]);
+    label = GTK_WIDGET(gtk_builder_get_object(widgetstree, "label25"));
+    gtk_label_set_text(GTK_LABEL(label), timezonelabel_text);
+
+    time_t current_time = time(NULL);
+    struct tm tm = *localtime(&current_time);
+
+    clockwindow = GTK_WIDGET(gtk_builder_get_object(widgetstree, "clockwindow"));
+    calendar = GTK_WIDGET(gtk_builder_get_object(widgetstree, "calendar"));
+    spinbutton_hrs = GTK_WIDGET(gtk_builder_get_object(widgetstree, "spinbutton_hrs"));
+    spinbutton_min = GTK_WIDGET(gtk_builder_get_object(widgetstree, "spinbutton_min"));
+    spinbutton_sec = GTK_WIDGET(gtk_builder_get_object(widgetstree, "spinbutton_sec"));
+
+    /* Select month/year BEFORE day, and before showing the window */
+    gtk_calendar_select_day(GTK_CALENDAR(calendar), 1);
+    gtk_calendar_select_month(GTK_CALENDAR(calendar), tm.tm_mon, tm.tm_year + 1900);
+    gtk_calendar_select_day(GTK_CALENDAR(calendar), tm.tm_mday);
+
+    gtk_spin_button_set_value(GTK_SPIN_BUTTON(spinbutton_hrs), tm.tm_hour);
+    gtk_spin_button_set_value(GTK_SPIN_BUTTON(spinbutton_min), tm.tm_min);
+    gtk_spin_button_set_value(GTK_SPIN_BUTTON(spinbutton_sec), tm.tm_sec);
+
+    utccheckbutton = GTK_WIDGET(gtk_builder_get_object(widgetstree, "utccheckbutton"));
+    gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(utccheckbutton), utcstate());
+
+    button_sync_now = GTK_WIDGET(gtk_builder_get_object(widgetstree, "button_sync_now"));
+    ntpcheckbutton = GTK_WIDGET(gtk_builder_get_object(widgetstree, "ntpcheckbutton"));
+    gtk_widget_set_sensitive(ntpcheckbutton, ntppresent());
+    gtk_widget_set_sensitive(button_sync_now, !ntppresent());
+    gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(ntpcheckbutton), ntpstate());
+    on_ntpcheckbutton_toggled(ntpcheckbutton, user_data);
+
+    gtk_widget_show(clockwindow);
 }
+
 
 void on_Language_clicked (GtkWidget *widget, gpointer user_data) {
 	GtkWidget *localewindow;
